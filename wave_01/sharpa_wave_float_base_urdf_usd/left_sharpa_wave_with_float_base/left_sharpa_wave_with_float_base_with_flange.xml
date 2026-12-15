@@ -131,8 +131,8 @@
                           <joint name="left_index_DIP" pos="0 0 0" axis="0 0 1" range="0 1.3963" class="DIP_joint" />
                           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP_visual" name="left_index_DP_visual" />
                           <geom type="mesh" contype="1" conaffinity="1" group="3" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP" name="left_index_DP" />
-                          <geom quat="0.5 0.5 -0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" solref="0.06 0.9" mesh="elastomer" name="left_index_elastomer_visual" />
-                          <geom contype="1" conaffinity="1" group="3" quat="0.5 0.5 -0.5 0.5" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_index_elastomer" />
+                          <geom quat="0.5 0.5 -0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_index_elastomer_visual" />
+                          <geom contype="1" conaffinity="1" group="3" quat="0.5 0.5 -0.5 0.5" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_index_elastomer" class="elastomer_geom" />
                           </body>
                         </body>
                       </body>
@@ -157,8 +157,8 @@
                           <joint name="left_middle_DIP" pos="0 0 0" axis="0 0 1" range="0 1.3963" class="DIP_joint" />
                           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP_visual" name="left_middle_DP_visual" />
                           <geom type="mesh" contype="1" conaffinity="1" group="3" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP" name="left_middle_DP" />
-                          <geom quat="0.5 0.5 -0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" solref="0.06 0.9" mesh="elastomer" name="left_middle_elastomer_visual" />
-                          <geom contype="1" conaffinity="1" group="3" quat="0.5 0.5 -0.5 0.5" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_middle_elastomer" />
+                          <geom quat="0.5 0.5 -0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_middle_elastomer_visual" />
+                          <geom contype="1" conaffinity="1" group="3" quat="0.5 0.5 -0.5 0.5" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_middle_elastomer" class="elastomer_geom" />
                           </body>
                         </body>
                       </body>
@@ -183,8 +183,8 @@
                           <joint name="left_ring_DIP" pos="0 0 0" axis="0 0 1" range="0 1.3963" class="DIP_joint" />
                           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP_visual" name="left_ring_DP_visual" />
                           <geom type="mesh" contype="1" conaffinity="1" group="3" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP" name="left_ring_DP" />
-                          <geom quat="0.499998 0.5 -0.5 0.500002" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" solref="0.06 0.9" mesh="elastomer" name="left_ring_elastomer_visual" />
-                          <geom contype="1" conaffinity="1" group="3" quat="0.499998 0.5 -0.5 0.500002" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_ring_elastomer" />
+                          <geom quat="0.499998 0.5 -0.5 0.500002" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_ring_elastomer_visual" />
+                          <geom contype="1" conaffinity="1" group="3" quat="0.499998 0.5 -0.5 0.500002" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_ring_elastomer" class="elastomer_geom" />
                           </body>
                         </body>
                       </body>
@@ -214,8 +214,8 @@
                             <joint name="left_pinky_DIP" pos="0 0 0" axis="0 0 1" range="0 1.3963" class="DIP_joint" />
                             <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP_visual" name="left_pinky_DP_visual" />
                             <geom type="mesh" contype="1" conaffinity="1" group="3" rgba="0.79216 0.81961 0.93333 1" mesh="left_DP" name="left_pinky_DP" />
-                            <geom quat="0.5 0.5 -0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" solref="0.06 0.9" mesh="elastomer" name="left_pinky_elastomer_visual" />
-                            <geom quat="0.5 0.5 -0.5 0.5" contype="1" conaffinity="1" group="3" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_pinky_elastomer" />
+                            <geom quat="0.5 0.5 -0.5 0.5" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_pinky_elastomer_visual" />
+                            <geom quat="0.5 0.5 -0.5 0.5" contype="1" conaffinity="1" group="3" type="mesh" rgba="0.2 1 0.2 1" mesh="elastomer" name="left_pinky_elastomer" class="elastomer_geom" />
                             </body>
                           </body>
                         </body>
