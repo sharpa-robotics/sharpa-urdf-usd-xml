@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mujoco model="D01W-W02-T5-WF-FTX-01-precise-collision">
+<mujoco model="D01W-W02-NA-01-precise-collision">
 
   <compiler angle="radian" inertiafromgeom="false" fusestatic="false" />
   <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" solver="Newton" iterations="500" tolerance="1e-8" cone="elliptic" impratio="5" noslip_iterations="3" noslip_tolerance="1e-6">
@@ -363,7 +363,7 @@
         <geom name="chassis_slider_link_1__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_019_chassis_slider_link_1_single_solid" conaffinity="249857" />
         <body name="chassis_steer_link_1" pos="0 0 0" quat="-0.7071054825112363 0.7071080798594735 0 0">
           <inertial pos="0.00025 0.01503 0.12768" mass="2.2" fullinertia="0.00634016 0.00574089 0.00451192 1.342e-05 4.34e-05 -0.00034928" />
-          <joint name="chassis_steer_joint_1" type="hinge" axis="0 0 1" user="34.56" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.93 2.93" />
+          <joint name="chassis_steer_joint_1" type="hinge" axis="0 0 1" user="34.5575" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.9322 2.9322" />
           <geom name="chassis_steer_link_1__visual_01" pos="0 -2.775557561562891e-17 0" quat="0.9999999999998379 -5.694372708964181e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_020_meshes__chassis_steer_link_1" />
           <geom name="chassis_steer_link_1__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_021_01_wheel_1_inner_motor_round_shell" conaffinity="249857" />
           <geom name="chassis_steer_link_1__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_022_02_wheel_1_inner_side_housing" conaffinity="249857" />
@@ -373,7 +373,7 @@
           <geom name="chassis_steer_link_1__collision_06" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_026_06_wheel_1_outer_round_hub" conaffinity="249857" />
           <body name="chassis_wheel_link_1" pos="0 0 0.156" quat="0.7071054825112363 0.7071080798594735 0 0">
             <inertial pos="0 0 0.0049" mass="0.8" fullinertia="0.00092925 0.00092975 0.00169653 2.1e-07 0 0" />
-            <joint name="chassis_wheel_joint_1" type="hinge" axis="0 0 1" user="29.23" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
+            <joint name="chassis_wheel_joint_1" type="hinge" axis="0 0 1" user="29.3215" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
             <geom name="chassis_wheel_link_1__visual_01" pos="0 -7.53716533630211e-13 -1.776644285300666e-07" quat="0.9999999999999595 -2.847186355037314e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_027_wheel_tire_visual_01" />
             <geom name="chassis_wheel_link_1__collision_01" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.9999999999999586 2.878518898796635e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0650000089564744 0.01499999966472385" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
             <geom name="chassis_wheel_link_1__collision_02" pos="0 7.19695691797704e-09 -0.0124998203804195" quat="0.9999999999999586 2.878518883831325e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0545 0.004" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
@@ -388,7 +388,7 @@
         <geom name="chassis_slider_link_2__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_029_chassis_slider_link_2_single_solid" conaffinity="249857" />
         <body name="chassis_steer_link_2" pos="0 0 0" quat="0.7071054825112363 0.7071080798594735 0 0">
           <inertial pos="0.00025 0.01503 0.12768" mass="2.2" fullinertia="0.00634016 0.00574089 0.00451192 1.342e-05 4.34e-05 -0.00034928" />
-          <joint name="chassis_steer_joint_2" type="hinge" axis="0 0 1" user="34.56" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.93 2.93" />
+          <joint name="chassis_steer_joint_2" type="hinge" axis="0 0 1" user="34.5575" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.9322 2.9322" />
           <geom name="chassis_steer_link_2__visual_01" pos="0 2.775557561562891e-17 0" quat="0.9999999999998379 5.694372708964181e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_030_meshes__chassis_steer_link_2" />
           <geom name="chassis_steer_link_2__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_021_01_wheel_1_inner_motor_round_shell" conaffinity="249857" />
           <geom name="chassis_steer_link_2__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_022_02_wheel_1_inner_side_housing" conaffinity="249857" />
@@ -398,7 +398,7 @@
           <geom name="chassis_steer_link_2__collision_06" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_026_06_wheel_1_outer_round_hub" conaffinity="249857" />
           <body name="chassis_wheel_link_2" pos="0 0 0.156" quat="0.7071054825112363 0.7071080798594735 0 0">
             <inertial pos="0 0 0.0049" mass="0.8" fullinertia="0.00092925 0.00092975 0.00169653 2.1e-07 0 0" />
-            <joint name="chassis_wheel_joint_2" type="hinge" axis="0 0 1" user="29.23" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
+            <joint name="chassis_wheel_joint_2" type="hinge" axis="0 0 1" user="29.3215" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
             <geom name="chassis_wheel_link_2__visual_01" pos="0 5.514616541191231e-13 1.776644285300666e-07" quat="0.9999999999996353 8.541559063862813e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_031_wheel_tire_visual_02" />
             <geom name="chassis_wheel_link_2__collision_01" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.9999999999999586 2.878518898796635e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0650000089564744 0.01499999966472385" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
             <geom name="chassis_wheel_link_2__collision_02" pos="0 -2.15897582688175e-08 -0.0125001796195597" quat="0.9999999999996272 -8.635556651493027e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0545 0.004" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
@@ -413,7 +413,7 @@
         <geom name="chassis_slider_link_3__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_033_chassis_slider_link_3_single_solid" conaffinity="249857" />
         <body name="chassis_steer_link_3" pos="0 0 0" quat="0.7071054825112363 0.7071080798594735 0 0">
           <inertial pos="0.00025 0.01503 0.12768" mass="2.2" fullinertia="0.00634016 0.00574089 0.00451192 1.342e-05 4.34e-05 -0.00034928" />
-          <joint name="chassis_steer_joint_3" type="hinge" axis="0 0 1" user="34.56" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.93 2.93" />
+          <joint name="chassis_steer_joint_3" type="hinge" axis="0 0 1" user="34.5575" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.9322 2.9322" />
           <geom name="chassis_steer_link_3__visual_01" pos="0 2.775557561562891e-17 0" quat="0.9999999999998379 5.694372708964181e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_034_meshes__chassis_steer_link_3" />
           <geom name="chassis_steer_link_3__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_021_01_wheel_1_inner_motor_round_shell" conaffinity="249857" />
           <geom name="chassis_steer_link_3__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_022_02_wheel_1_inner_side_housing" conaffinity="249857" />
@@ -423,7 +423,7 @@
           <geom name="chassis_steer_link_3__collision_06" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_026_06_wheel_1_outer_round_hub" conaffinity="249857" />
           <body name="chassis_wheel_link_3" pos="0 0 0.156" quat="0.7071054825112363 0.7071080798594735 0 0">
             <inertial pos="0 0 0.0049" mass="0.8" fullinertia="0.00092925 0.00092975 0.00169653 2.1e-07 0 0" />
-            <joint name="chassis_wheel_joint_3" type="hinge" axis="0 0 1" user="29.23" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
+            <joint name="chassis_wheel_joint_3" type="hinge" axis="0 0 1" user="29.3215" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
             <geom name="chassis_wheel_link_3__visual_01" pos="0 5.514616541191231e-13 1.776644285300666e-07" quat="0.9999999999996353 8.541559063862813e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_035_wheel_tire_visual_03" />
             <geom name="chassis_wheel_link_3__collision_01" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.9999999999999586 2.878518898796635e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0650000089564744 0.01499999966472385" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
             <geom name="chassis_wheel_link_3__collision_02" pos="0 -2.15897582688175e-08 -0.0125001796195597" quat="0.9999999999996272 -8.635556651493027e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0545 0.004" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
@@ -438,7 +438,7 @@
         <geom name="chassis_slider_link_4__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_037_chassis_slider_link_4_single_solid" conaffinity="249857" />
         <body name="chassis_steer_link_4" pos="0 0 0" quat="-0.7071054825112363 0.7071080798594735 0 0">
           <inertial pos="0.00025 0.01503 0.12768" mass="2.2" fullinertia="0.00634016 0.00574089 0.00451192 1.342e-05 4.34e-05 -0.00034928" />
-          <joint name="chassis_steer_joint_4" type="hinge" axis="0 0 1" user="34.56" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.93 2.93" />
+          <joint name="chassis_steer_joint_4" type="hinge" axis="0 0 1" user="34.5575" actuatorfrclimited="true" actuatorfrcrange="-13.5 13.5" limited="true" range="-2.9322 2.9322" />
           <geom name="chassis_steer_link_4__visual_01" pos="0 -2.775557561562891e-17 0" quat="0.9999999999998379 -5.694372708964181e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_038_meshes__chassis_steer_link_4" />
           <geom name="chassis_steer_link_4__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_039_01_wheel_4_inner_motor_round_shell" conaffinity="249857" />
           <geom name="chassis_steer_link_4__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_040_02_wheel_4_inner_side_housing" conaffinity="249857" />
@@ -448,7 +448,7 @@
           <geom name="chassis_steer_link_4__collision_06" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_044_06_wheel_4_outer_round_hub" conaffinity="249857" />
           <body name="chassis_wheel_link_4" pos="0 0 0.156" quat="0.7071054825112363 0.7071080798594735 0 0">
             <inertial pos="0 0 0.0049" mass="0.8" fullinertia="0.00092925 0.00092975 0.00169653 2.1e-07 0 0" />
-            <joint name="chassis_wheel_joint_4" type="hinge" axis="0 0 1" user="29.23" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
+            <joint name="chassis_wheel_joint_4" type="hinge" axis="0 0 1" user="29.3215" actuatorfrclimited="true" actuatorfrcrange="-9 9" limited="false" />
             <geom name="chassis_wheel_link_4__visual_01" pos="0 -7.53716533630211e-13 -1.776644285300666e-07" quat="0.9999999999999595 -2.847186355037314e-07 0 0" density="0" group="2" contype="0" conaffinity="0" rgba="0.867 0.867 0.89 1" type="mesh" mesh="mesh_045_wheel_tire_visual_04" />
             <geom name="chassis_wheel_link_4__collision_01" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.9999999999999586 2.878518898796635e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0650000089564744 0.01499999966472385" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
             <geom name="chassis_wheel_link_4__collision_02" pos="0 7.19695691797704e-09 -0.0124998203804195" quat="0.9999999999999586 2.878518883831325e-07 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="cylinder" size="0.0545 0.004" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
@@ -611,7 +611,7 @@
                             <geom name="right_arm_link_3__collision_05" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_136_05_right_arm_link_3_upper_long_shell_001" conaffinity="249857" />
                             <body name="right_arm_link_4" pos="-0.0192 0 0" quat="-0.7071054825112363 0.7071080798594735 0 0">
                               <inertial pos="-0.00014 0.0106 0.00035" mass="234.56E-03" fullinertia="0.0002780392 0.00018969712 0.00027557663 -3.67999e-06 -8.7777e-07 4.1773e-07" />
-                              <joint name="right_arm_joint_4" type="hinge" axis="0 0 1" user="11.3935" actuatorfrclimited="true" actuatorfrcrange="-59.06 59.06" limited="true" range="-0.1745 2.2689" />
+                              <joint name="right_arm_joint_4" type="hinge" axis="0 0 1" user="8.029" actuatorfrclimited="true" actuatorfrcrange="-43.1 43.1" limited="true" range="-0.1745 2.1817" />
                               <geom name="right_arm_link_4__visual_01" pos="-3.747691678795961e-07 8.346262703184948e-08 3.461788450342951e-08" quat="0.9999999999998854 -4.481226686091029e-07 1.633933675969058e-07 -4.207988972056953e-08" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_137_meshes_arm__right_arm_link_4" />
                               <geom name="right_arm_link_4__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_138_01_base_flange" conaffinity="249857" />
                               <geom name="right_arm_link_4__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_139_02_fork_root" conaffinity="249857" />
@@ -621,7 +621,7 @@
                               <geom name="right_arm_link_4__collision_06" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_143_06_upper_neck" conaffinity="249857" />
                               <body name="right_arm_link_5" pos="0 0.24315 0" quat="0.4999981633974483 0.4999999999966268 -0.4999999999966268 0.5000018366025517">
                                 <inertial pos="-0.00061 -0.00029 0.1057" mass="1092.27E-03" fullinertia="0.00748197362 0.00763366689 0.0011886077 -4.375811e-05 -0.00010200787 -1.668209e-05" />
-                                <joint name="right_arm_joint_5" type="hinge" axis="0 0 1" user="22.787" actuatorfrclimited="true" actuatorfrcrange="-29.53 29.53" limited="true" range="-2.0944 2.0944" />
+                                <joint name="right_arm_joint_5" type="hinge" axis="0 0 1" user="16.057" actuatorfrclimited="true" actuatorfrcrange="-21.56 21.56" limited="true" range="-2.0944 2.0944" />
                                 <geom name="right_arm_link_5__visual_01" pos="-1.833028711595297e-07 3.543061198457709e-07 -8.346383006951896e-08" quat="0.9999999999961349 -1.878681618341122e-06 4.48119072768902e-07 -1.999996742226831e-06" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_144_meshes_arm__right_arm_link_5" />
                                 <geom name="right_arm_link_5__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_145_01_front_upper_bridge" conaffinity="249857" />
                                 <geom name="right_arm_link_5__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_146_02_left_lower_cheek" conaffinity="249857" />
@@ -632,7 +632,7 @@
                                 <geom name="right_arm_link_5__collision_07" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_151_07_upper_shell_capped" conaffinity="249857" />
                                 <body name="right_arm_link_6" pos="0 0 0" quat="0.5000249993783629 -0.4999768360626441 0.5000231628575238 0.4999749993783835">
                                   <inertial pos="-6.999999999999999e-05 -0.00578 0.00017" mass="98.31E-03" fullinertia="4.523547e-05 3.801841e-05 2.249676e-05 -1.198e-08 1.2911e-07 -3.3533e-07" />
-                                  <joint name="right_arm_joint_6" type="hinge" axis="0 0 1" user="26.7035" actuatorfrclimited="true" actuatorfrcrange="-25.2 25.2" limited="true" range="-1.0472 1.5708" />
+                                  <joint name="right_arm_joint_6" type="hinge" axis="0 0 1" user="15.708" actuatorfrclimited="true" actuatorfrcrange="-18.4 18.4" limited="true" range="-0.8727 1.501" />
                                   <geom name="right_arm_link_6__visual_01" pos="8.346315660823223e-08 1.833373060589061e-07 3.542884612073305e-07" quat="0.9999999999965083 1.836592049514774e-06 1.878642494907167e-06 2.845409663230834e-07" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_152_meshes_arm__right_arm_link_6" />
                                   <geom name="right_arm_link_6__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_153_01_left_inner_step" conaffinity="249857" />
                                   <geom name="right_arm_link_6__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_154_02_left_middle_shoulder" conaffinity="249857" />
@@ -643,7 +643,7 @@
                                   <geom name="right_arm_link_6__collision_07" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_159_07_slot_bottom_bridge" conaffinity="249857" />
                                   <body name="right_arm_link_7" pos="0 0 0" quat="0.7071067811865462 0.7071067811865488 0 0">
                                     <inertial pos="0.03779 -0.01288 -0.00609" mass="208.83E-03" fullinertia="0.00022966268 0.00020279389 0.00016879725 0.00002340407 0.00005332772 -0.00006549448" />
-                                    <joint name="right_arm_joint_7" type="hinge" axis="0 0 1" user="26.7035" actuatorfrclimited="true" actuatorfrcrange="-25.2 25.2" limited="true" range="-0.8727 0.8727" />
+                                    <joint name="right_arm_joint_7" type="hinge" axis="0 0 1" user="15.708" actuatorfrclimited="true" actuatorfrcrange="-18.4 18.4" limited="true" range="-0.733 0.733" />
                                     <geom name="right_arm_link_7__visual_01" pos="8.346315660823223e-08 3.542884612212083e-07 -1.833373060589061e-07" quat="0.9999999999965083 1.836592047786379e-06 2.845409663965653e-07 -1.878642494739503e-06" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_160_meshes_arm__right_arm_link_7_v2" />
                                     <geom name="right_arm_link_7__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_161_01_camera_pod_001" conaffinity="249857" />
                                     <geom name="right_arm_link_7__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_162_02_horizontal_base_001" conaffinity="249857" />
@@ -879,7 +879,7 @@
                             <geom name="left_arm_link_3__collision_05" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_223_05_left_arm_link_3_upper_long_shell_001_001" conaffinity="249857" />
                             <body name="left_arm_link_4" pos="-0.0192 0 0" quat="0.7071054825112363 0.7071080798594735 0 0">
                               <inertial pos="-0.00014 0.0106 0.00035" mass="234.56E-03" fullinertia="0.0002780392 0.00018969712 0.00027557663 -3.67999e-06 -8.7777e-07 4.1773e-07" />
-                              <joint name="left_arm_joint_4" type="hinge" axis="0 0 1" user="11.3935" actuatorfrclimited="true" actuatorfrcrange="-59.06 59.06" limited="true" range="-0.1745 2.2689" />
+                              <joint name="left_arm_joint_4" type="hinge" axis="0 0 1" user="8.029" actuatorfrclimited="true" actuatorfrcrange="-43.1 43.1" limited="true" range="-0.1745 2.1817" />
                               <geom name="left_arm_link_4__visual_01" pos="-4.477563829985431e-07 -4.838390021966177e-08 -4.234504416555929e-08" quat="0.9999999999999457 -3.267908969046551e-07 -2.006352335337774e-13 -4.207226287996197e-08" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_224_meshes_arm__left_arm_link_4" />
                               <geom name="left_arm_link_4__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_225_01_base_flange_001" conaffinity="249857" />
                               <geom name="left_arm_link_4__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_226_02_fork_root_001" conaffinity="249857" />
@@ -889,7 +889,7 @@
                               <geom name="left_arm_link_4__collision_06" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_230_06_upper_neck_001" conaffinity="249857" />
                               <body name="left_arm_link_5" pos="0 0.24315 0" quat="0.4999981633974483 -0.4999999999966268 0.4999999999966268 0.5000018366025517">
                                 <inertial pos="-0.00061 0.00029 -0.1057" mass="1092.27E-03" fullinertia="0.00748197362 0.00763366689 0.0011886077 4.375811e-05 0.00010200787 -1.668209e-05" />
-                                <joint name="left_arm_joint_5" type="hinge" axis="0 0 1" user="22.787" actuatorfrclimited="true" actuatorfrcrange="-29.53 29.53" limited="true" range="-2.0944 2.0944" />
+                                <joint name="left_arm_joint_5" type="hinge" axis="0 0 1" user="16.057" actuatorfrclimited="true" actuatorfrcrange="-21.56 21.56" limited="true" range="-2.0944 2.0944" />
                                 <geom name="left_arm_link_5__visual_01" pos="2.012650269223037e-07 4.272960800189018e-07 -4.838238332194322e-08" quat="0.9999999999964954 1.878675414737338e-06 3.267941926794646e-07 -1.83660215212196e-06" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_231_meshes_arm__left_arm_link_5" />
                                 <geom name="left_arm_link_5__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_232_01_front_upper_bridge_001" conaffinity="249857" />
                                 <geom name="left_arm_link_5__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_233_02_left_lower_cheek_001" conaffinity="249857" />
@@ -900,7 +900,7 @@
                                 <geom name="left_arm_link_5__collision_07" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_238_07_upper_shell_capped_001" conaffinity="249857" />
                                 <body name="left_arm_link_6" pos="0 0 0" quat="0.4999981633974483 0.4999999999966268 -0.4999999999966268 0.5000018366025517">
                                   <inertial pos="-6.999999999999999e-05 -0.00578 0.00017" mass="98.31E-03" fullinertia="4.523547e-05 3.801841e-05 2.249676e-05 -1.198e-08 1.2911e-07 -3.3533e-07" />
-                                  <joint name="left_arm_joint_6" type="hinge" axis="0 0 1" user="26.7035" actuatorfrclimited="true" actuatorfrcrange="-25.2 25.2" limited="true" range="-1.0472 1.5708" />
+                                  <joint name="left_arm_joint_6" type="hinge" axis="0 0 1" user="15.708" actuatorfrclimited="true" actuatorfrcrange="-18.4 18.4" limited="true" range="-0.8727 1.501" />
                                   <geom name="left_arm_link_6__visual_01" pos="-4.838312273047762e-08 -2.012664187533986e-07 -4.272953407213897e-07" quat="0.9999999999968222 -1.673211911497123e-06 -1.878672995234467e-06 -1.633895366570198e-07" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_239_meshes_arm__left_arm_link_6" />
                                   <geom name="left_arm_link_6__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_240_01_left_inner_step" conaffinity="249857" />
                                   <geom name="left_arm_link_6__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_241_02_left_middle_shoulder" conaffinity="249857" />
@@ -911,7 +911,7 @@
                                   <geom name="left_arm_link_6__collision_07" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_246_07_slot_bottom_bridge" conaffinity="249857" />
                                   <body name="left_arm_link_7" pos="0 0 0" quat="-0.7071054825112363 0.7071080798594735 0 0">
                                     <inertial pos="0.03779 -0.01195 0.00608" mass="209.03E-03" fullinertia="0.00023431000 0.00020271918 0.00017367256 0.00002161943 -0.00005339963 0.00006653014" />
-                                    <joint name="left_arm_joint_7" type="hinge" axis="0 0 1" user="26.7035" actuatorfrclimited="true" actuatorfrcrange="-25.2 25.2" limited="true" range="-0.8727 0.8727" />
+                                    <joint name="left_arm_joint_7" type="hinge" axis="0 0 1" user="15.708" actuatorfrclimited="true" actuatorfrcrange="-18.4 18.4" limited="true" range="-0.733 0.733" />
                                     <geom name="left_arm_link_7__visual_01" pos="-4.838312273047762e-08 4.272960800050241e-07 -2.012648492033531e-07" quat="0.9999999999963052 -1.957930546934148e-06 1.633969723165222e-07 -1.878672348561038e-06" density="0" group="2" contype="0" conaffinity="0" rgba="1 1 1 1" type="mesh" mesh="mesh_247_meshes_arm__left_arm_link_7_v2" />
                                     <geom name="left_arm_link_7__collision_01" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_248_01_link_horizontal_bridge" conaffinity="249857" />
                                     <geom name="left_arm_link_7__collision_02" pos="0 0 0" quat="1 0 0 0" density="0" group="3" rgba="0.7 0.7 0.7 0.35" type="mesh" mesh="mesh_249_02_link_lower_round_base" conaffinity="249857" />
@@ -1202,10 +1202,10 @@
     <motor name="right_arm_joint_1_motor" joint="right_arm_joint_1" gear="1" ctrllimited="true" ctrlrange="-100 100" forcelimited="true" forcerange="-100 100" />
     <motor name="right_arm_joint_2_motor" joint="right_arm_joint_2" gear="1" ctrllimited="true" ctrlrange="-100 100" forcelimited="true" forcerange="-100 100" />
     <motor name="right_arm_joint_3_motor" joint="right_arm_joint_3" gear="1" ctrllimited="true" ctrlrange="-49 49" forcelimited="true" forcerange="-49 49" />
-    <motor name="right_arm_joint_4_motor" joint="right_arm_joint_4" gear="1" ctrllimited="true" ctrlrange="-59.06 59.06" forcelimited="true" forcerange="-59.06 59.06" />
-    <motor name="right_arm_joint_5_motor" joint="right_arm_joint_5" gear="1" ctrllimited="true" ctrlrange="-29.53 29.53" forcelimited="true" forcerange="-29.53 29.53" />
-    <motor name="right_arm_joint_6_motor" joint="right_arm_joint_6" gear="1" ctrllimited="true" ctrlrange="-25.2 25.2" forcelimited="true" forcerange="-25.2 25.2" />
-    <motor name="right_arm_joint_7_motor" joint="right_arm_joint_7" gear="1" ctrllimited="true" ctrlrange="-25.2 25.2" forcelimited="true" forcerange="-25.2 25.2" />
+    <motor name="right_arm_joint_4_motor" joint="right_arm_joint_4" gear="1" ctrllimited="true" ctrlrange="-43.1 43.1" forcelimited="true" forcerange="-43.1 43.1" />
+    <motor name="right_arm_joint_5_motor" joint="right_arm_joint_5" gear="1" ctrllimited="true" ctrlrange="-21.56 21.56" forcelimited="true" forcerange="-21.56 21.56" />
+    <motor name="right_arm_joint_6_motor" joint="right_arm_joint_6" gear="1" ctrllimited="true" ctrlrange="-18.4 18.4" forcelimited="true" forcerange="-18.4 18.4" />
+    <motor name="right_arm_joint_7_motor" joint="right_arm_joint_7" gear="1" ctrllimited="true" ctrlrange="-18.4 18.4" forcelimited="true" forcerange="-18.4 18.4" />
     <motor name="right_thumb_CMC_FE_motor" joint="right_thumb_CMC_FE" gear="1" ctrllimited="true" ctrlrange="-3.3 3.3" forcelimited="true" forcerange="-3.3 3.3" />
     <motor name="right_thumb_CMC_AA_motor" joint="right_thumb_CMC_AA" gear="1" ctrllimited="true" ctrlrange="-3.3 3.3" forcelimited="true" forcerange="-3.3 3.3" />
     <motor name="right_thumb_MCP_FE_motor" joint="right_thumb_MCP_FE" gear="1" ctrllimited="true" ctrlrange="-1.864 1.864" forcelimited="true" forcerange="-1.864 1.864" />
@@ -1230,10 +1230,10 @@
     <motor name="left_arm_joint_1_motor" joint="left_arm_joint_1" gear="1" ctrllimited="true" ctrlrange="-100 100" forcelimited="true" forcerange="-100 100" />
     <motor name="left_arm_joint_2_motor" joint="left_arm_joint_2" gear="1" ctrllimited="true" ctrlrange="-100 100" forcelimited="true" forcerange="-100 100" />
     <motor name="left_arm_joint_3_motor" joint="left_arm_joint_3" gear="1" ctrllimited="true" ctrlrange="-49 49" forcelimited="true" forcerange="-49 49" />
-    <motor name="left_arm_joint_4_motor" joint="left_arm_joint_4" gear="1" ctrllimited="true" ctrlrange="-59.06 59.06" forcelimited="true" forcerange="-59.06 59.06" />
-    <motor name="left_arm_joint_5_motor" joint="left_arm_joint_5" gear="1" ctrllimited="true" ctrlrange="-29.53 29.53" forcelimited="true" forcerange="-29.53 29.53" />
-    <motor name="left_arm_joint_6_motor" joint="left_arm_joint_6" gear="1" ctrllimited="true" ctrlrange="-25.2 25.2" forcelimited="true" forcerange="-25.2 25.2" />
-    <motor name="left_arm_joint_7_motor" joint="left_arm_joint_7" gear="1" ctrllimited="true" ctrlrange="-25.2 25.2" forcelimited="true" forcerange="-25.2 25.2" />
+    <motor name="left_arm_joint_4_motor" joint="left_arm_joint_4" gear="1" ctrllimited="true" ctrlrange="-43.1 43.1" forcelimited="true" forcerange="-43.1 43.1" />
+    <motor name="left_arm_joint_5_motor" joint="left_arm_joint_5" gear="1" ctrllimited="true" ctrlrange="-21.56 21.56" forcelimited="true" forcerange="-21.56 21.56" />
+    <motor name="left_arm_joint_6_motor" joint="left_arm_joint_6" gear="1" ctrllimited="true" ctrlrange="-18.4 18.4" forcelimited="true" forcerange="-18.4 18.4" />
+    <motor name="left_arm_joint_7_motor" joint="left_arm_joint_7" gear="1" ctrllimited="true" ctrlrange="-18.4 18.4" forcelimited="true" forcerange="-18.4 18.4" />
     <motor name="left_thumb_CMC_FE_motor" joint="left_thumb_CMC_FE" gear="1" ctrllimited="true" ctrlrange="-3.3 3.3" forcelimited="true" forcerange="-3.3 3.3" />
     <motor name="left_thumb_CMC_AA_motor" joint="left_thumb_CMC_AA" gear="1" ctrllimited="true" ctrlrange="-3.3 3.3" forcelimited="true" forcerange="-3.3 3.3" />
     <motor name="left_thumb_MCP_FE_motor" joint="left_thumb_MCP_FE" gear="1" ctrllimited="true" ctrlrange="-1.864 1.864" forcelimited="true" forcerange="-1.864 1.864" />
