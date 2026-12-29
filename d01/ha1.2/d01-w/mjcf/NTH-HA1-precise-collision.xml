@@ -437,10 +437,10 @@
         <joint name="chassis_slider_joint_1" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_1" quat="0.707105 -0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_1" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_1" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <body name="chassis_wheel_link_1" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_1" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_1" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom name="chassis_wheel_link_1_collision_02" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.999999999999959 2.87851889879664e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0650000089564744 0.0149999996647239" />
             <geom name="chassis_wheel_link_1_hub_inner" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 7.19695691797704e-09 -0.0124998203804195" quat="0.999999999999959 2.87851888383133e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0545 0.004" />
             <geom name="chassis_wheel_link_1_hub_middle" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 -2.01430351028282e-09 0.00350017961957782" quat="0.999999999999959 2.87851888383133e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.052 0.012" />
@@ -463,10 +463,10 @@
         <joint name="chassis_slider_joint_2" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_2" quat="0.707105 0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_2" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_2" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <body name="chassis_wheel_link_2" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_2" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_2" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom name="chassis_wheel_link_2_collision_02" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.999999999999959 2.87851889879664e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0650000089564744 0.0149999996647239" />
             <geom name="chassis_wheel_link_2_hub_inner" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 -2.15897582688175e-08 -0.0125001796195597" quat="0.999999999999627 -8.63555665149303e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0545 0.004" />
             <geom name="chassis_wheel_link_2_hub_middle" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 6.04402301594984e-09 0.00349982038041646" quat="0.999999999999627 -8.63555665149303e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.052 0.012" />
@@ -489,10 +489,10 @@
         <joint name="chassis_slider_joint_3" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_3" quat="0.707105 0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_3" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_3" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <body name="chassis_wheel_link_3" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_3" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_3" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom name="chassis_wheel_link_3_collision_02" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.999999999999959 2.87851889879664e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0650000089564744 0.0149999996647239" />
             <geom name="chassis_wheel_link_3_hub_inner" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 -2.15897582688175e-08 -0.0125001796195597" quat="0.999999999999627 -8.63555665149303e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0545 0.004" />
             <geom name="chassis_wheel_link_3_hub_middle" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 6.04402301594984e-09 0.00349982038041646" quat="0.999999999999627 -8.63555665149303e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.052 0.012" />
@@ -515,10 +515,10 @@
         <joint name="chassis_slider_joint_4" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_4" quat="0.707105 -0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_4" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_4" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <body name="chassis_wheel_link_4" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_4" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_4" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom name="chassis_wheel_link_4_collision_02" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="3.34996679385634e-11 1.02447308416844e-09 1.71474539456727e-07" quat="0.999999999999959 2.87851889879664e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0650000089564744 0.0149999996647239" />
             <geom name="chassis_wheel_link_4_hub_inner" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 7.19695691797704e-09 -0.0124998203804195" quat="0.999999999999959 2.87851888383133e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.0545 0.004" />
             <geom name="chassis_wheel_link_4_hub_middle" type="cylinder" rgba="0.867 0.867 0.89 1" group="3" pos="0 -2.01430351028282e-09 0.00350017961957782" quat="0.999999999999959 2.87851888383133e-07 0 0" density="0" contype="0" conaffinity="262141" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" size="0.052 0.012" />

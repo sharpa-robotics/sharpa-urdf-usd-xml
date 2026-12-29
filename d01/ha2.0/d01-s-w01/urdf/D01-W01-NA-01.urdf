@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<robot name="D01S-W01-T5-WF-FTX-01">
+<robot name="D01-W01-NA-01">
 
   <link name="lower_body_base_link">
     <inertial>
@@ -393,7 +393,7 @@
     <parent link="right_arm_link_3" />
     <child link="right_arm_link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.1745" upper="2.2689" effort="59.06" velocity="11.3935" />
+    <limit lower="-0.1745" upper="2.1817" effort="43.1" velocity="8.029" />
   </joint>
   <link name="right_arm_link_5">
     <inertial>
@@ -422,7 +422,7 @@
     <parent link="right_arm_link_4" />
     <child link="right_arm_link_5" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.0944" upper="2.0944" effort="29.53" velocity="22.787" />
+    <limit lower="-2.0944" upper="2.0944" effort="21.56" velocity="16.057" />
   </joint>
   <link name="right_arm_link_6">
     <inertial>
@@ -451,7 +451,7 @@
     <parent link="right_arm_link_5" />
     <child link="right_arm_link_6" />
     <axis xyz="0 0 1" />
-    <limit lower="-1.0472" upper="1.5708" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.8727" upper="1.501" effort="18.4" velocity="15.708" />
   </joint>
   <link name="right_arm_link_7">
     <inertial>
@@ -480,7 +480,7 @@
     <parent link="right_arm_link_6" />
     <child link="right_arm_link_7" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.8727" upper="0.8727" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.733" upper="0.733" effort="18.4" velocity="15.708" />
   </joint>
   <link name="right_arm_cam_link">
     <!-- <visual name="right_arm_cam_link_visual_1">
@@ -1497,7 +1497,7 @@
     <parent link="left_arm_link_3" />
     <child link="left_arm_link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.1745" upper="2.2689" effort="59.06" velocity="11.3935" />
+    <limit lower="-0.1745" upper="2.1817" effort="43.1" velocity="8.029" />
   </joint>
   <link name="left_arm_link_5">
     <inertial>
@@ -1526,7 +1526,7 @@
     <parent link="left_arm_link_4" />
     <child link="left_arm_link_5" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.0944" upper="2.0944" effort="29.53" velocity="22.787" />
+    <limit lower="-2.0944" upper="2.0944" effort="21.56" velocity="16.057" />
   </joint>
   <link name="left_arm_link_6">
     <inertial>
@@ -1555,7 +1555,7 @@
     <parent link="left_arm_link_5" />
     <child link="left_arm_link_6" />
     <axis xyz="0 0 1" />
-    <limit lower="-1.0472" upper="1.5708" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.8727" upper="1.501" effort="18.4" velocity="15.708" />
   </joint>
   <link name="left_arm_link_7">
     <inertial>
@@ -1584,7 +1584,7 @@
     <parent link="left_arm_link_6" />
     <child link="left_arm_link_7" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.8727" upper="0.8727" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.733" upper="0.733" effort="18.4" velocity="15.708" />
   </joint>
   <link name="left_arm_cam_link">
     <!-- <visual name="left_arm_cam_link_visual_1">
@@ -2509,6 +2509,12 @@
       </geometry>
     </collision>
   </link>
+  <joint name="neck_base_joint" type="fixed">
+    <origin xyz="-0.024 0 0.2365" rpy="0 0 0" />
+    <parent link="torso_base_link" />
+    <child link="neck_base_link" />
+    <axis xyz="0 0 0" />
+  </joint>
   <link name="neck_base_link_fabric">
     <visual name="neck_base_link_fabric_visual_1">
       <origin xyz="0 0 0" rpy="0 0 0" />
@@ -2524,12 +2530,6 @@
     <origin xyz="0 0 0" rpy="0 0 0" />
     <parent link="neck_base_link" />
     <child link="neck_base_link_fabric" />
-  </joint>
-  <joint name="neck_base_joint" type="fixed">
-    <origin xyz="-0.024 0 0.2365" rpy="0 0 0" />
-    <parent link="torso_base_link" />
-    <child link="neck_base_link" />
-    <axis xyz="0 0 0" />
   </joint>
   <link name="neck_link_1">
     <inertial>

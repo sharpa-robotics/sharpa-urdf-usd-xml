@@ -97,11 +97,11 @@
         <joint name="chassis_slider_joint_1" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_1" quat="0.707105 -0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_1" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_1" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="mesh_meshes__chassis_steer_link_1" name="visual_g010" />
           <body name="chassis_wheel_link_1" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_1" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_1" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_1" name="chassis_wheel_link_1_old_visual_01" />
             <geom type="mesh" group="3" density="0" rgba="1 1 1 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_1" name="chassis_wheel_link_1_old_visual_01_collision" contype="0" conaffinity="475133" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
           </body>
@@ -115,11 +115,11 @@
         <joint name="chassis_slider_joint_2" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_2" quat="0.707105 0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_2" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_2" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="mesh_meshes__chassis_steer_link_2" name="visual_g018" />
           <body name="chassis_wheel_link_2" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_2" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_2" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_2" name="chassis_wheel_link_2_old_visual_01" />
             <geom type="mesh" group="3" density="0" rgba="1 1 1 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_2" name="chassis_wheel_link_2_old_visual_01_collision" contype="0" conaffinity="475133" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
           </body>
@@ -133,11 +133,11 @@
         <joint name="chassis_slider_joint_3" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_3" quat="0.707105 0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_3" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_3" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="mesh_meshes__chassis_steer_link_3" name="visual_g026" />
           <body name="chassis_wheel_link_3" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_3" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_3" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_3" name="chassis_wheel_link_3_old_visual_01" />
             <geom type="mesh" group="3" density="0" rgba="1 1 1 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_3" name="chassis_wheel_link_3_old_visual_01_collision" contype="0" conaffinity="475133" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
           </body>
@@ -151,11 +151,11 @@
         <joint name="chassis_slider_joint_4" pos="0 0 0" axis="0 0 1" type="slide" range="0 0.06" actuatorfrcrange="-150 150" limited="true" actuatorfrclimited="true" damping="8" armature="0.05" frictionloss="2" user="0.05" />
         <body name="chassis_steer_link_4" quat="0.707105 -0.707108 0 0">
           <inertial pos="0.00025 0.01503 0.12768" quat="0.991587 -0.128886 -0.0114702 0.0033582" mass="2.2" diaginertia="0.00634124 0.00583321 0.00441852" />
-          <joint name="chassis_steer_joint_4" pos="0 0 0" axis="0 0 1" range="-2.93 2.93" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.56" />
+          <joint name="chassis_steer_joint_4" pos="0 0 0" axis="0 0 1" range="-2.9322 2.9322" actuatorfrcrange="-13.5 13.5" limited="true" actuatorfrclimited="true" damping="2.0" armature="0.001377" user="34.5575" />
           <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="mesh_meshes__chassis_steer_link_4" name="visual_g034" />
           <body name="chassis_wheel_link_4" pos="0 0 0.156" quat="0.707105 0.707108 0 0">
             <inertial pos="0 0 0.0049" quat="0.12288 0.696348 -0.12288 0.696348" mass="0.8" diaginertia="0.00169653 0.000929826 0.000929174" />
-            <joint name="chassis_wheel_joint_4" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.23" />
+            <joint name="chassis_wheel_joint_4" pos="0 0 0" axis="0 0 1" damping="0.03" frictionloss="0.15" armature="0.0087" actuatorfrcrange="-9 9" user="29.3215" />
             <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" rgba="0.867 0.867 0.89 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_4" name="chassis_wheel_link_4_old_visual_01" />
             <geom type="mesh" group="3" density="0" rgba="1 1 1 1" mesh="visual_old_mesh_meshes__chassis_wheel_link_4" name="chassis_wheel_link_4_old_visual_01_collision" contype="0" conaffinity="475133" condim="4" friction="1.2 0.002 0.002" solref="0.01 1" priority="1" />
           </body>

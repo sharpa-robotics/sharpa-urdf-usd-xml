@@ -84,7 +84,7 @@
     <parent link="chassis_slider_link_1" />
     <child link="chassis_steer_link_1" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_1">
     <inertial>
@@ -113,7 +113,7 @@
     <parent link="chassis_steer_link_1" />
     <child link="chassis_wheel_link_1" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="chassis_slider_link_2">
     <inertial>
@@ -171,7 +171,7 @@
     <parent link="chassis_slider_link_2" />
     <child link="chassis_steer_link_2" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_2">
     <inertial>
@@ -200,7 +200,7 @@
     <parent link="chassis_steer_link_2" />
     <child link="chassis_wheel_link_2" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="chassis_slider_link_3">
     <inertial>
@@ -258,7 +258,7 @@
     <parent link="chassis_slider_link_3" />
     <child link="chassis_steer_link_3" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_3">
     <inertial>
@@ -287,7 +287,7 @@
     <parent link="chassis_steer_link_3" />
     <child link="chassis_wheel_link_3" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="chassis_slider_link_4">
     <inertial>
@@ -345,7 +345,7 @@
     <parent link="chassis_slider_link_4" />
     <child link="chassis_steer_link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_4">
     <inertial>
@@ -374,7 +374,7 @@
     <parent link="chassis_steer_link_4" />
     <child link="chassis_wheel_link_4" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="JT16_steer_link">
     <inertial>

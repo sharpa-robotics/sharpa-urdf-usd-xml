@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<robot name="D01W-W01-T5-WF-FTX-01">
+<robot name="D01W-W02-NA-01">
 
   <link name="chassis_root_link">
     <inertial>
@@ -78,7 +78,7 @@
     <parent link="chassis_slider_link_1" />
     <child link="chassis_steer_link_1" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_1">
     <inertial>
@@ -107,7 +107,7 @@
     <parent link="chassis_steer_link_1" />
     <child link="chassis_wheel_link_1" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="chassis_slider_link_2">
     <inertial>
@@ -164,7 +164,7 @@
     <parent link="chassis_slider_link_2" />
     <child link="chassis_steer_link_2" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_2">
     <inertial>
@@ -193,7 +193,7 @@
     <parent link="chassis_steer_link_2" />
     <child link="chassis_wheel_link_2" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="chassis_slider_link_3">
     <inertial>
@@ -250,7 +250,7 @@
     <parent link="chassis_slider_link_3" />
     <child link="chassis_steer_link_3" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_3">
     <inertial>
@@ -279,7 +279,7 @@
     <parent link="chassis_steer_link_3" />
     <child link="chassis_wheel_link_3" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="chassis_slider_link_4">
     <inertial>
@@ -336,7 +336,7 @@
     <parent link="chassis_slider_link_4" />
     <child link="chassis_steer_link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.93" upper="2.93" effort="13.5" velocity="34.56" />
+    <limit lower="-2.9322" upper="2.9322" effort="13.5" velocity="34.5575" />
   </joint>
   <link name="chassis_wheel_link_4">
     <inertial>
@@ -365,7 +365,7 @@
     <parent link="chassis_steer_link_4" />
     <child link="chassis_wheel_link_4" />
     <axis xyz="0 0 1" />
-    <limit effort="9" velocity="29.23" />
+    <limit effort="9" velocity="29.3215" />
   </joint>
   <link name="JT16_steer_link">
     <inertial>
@@ -901,7 +901,7 @@
     <parent link="right_arm_link_3" />
     <child link="right_arm_link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.1745" upper="2.2689" effort="59.06" velocity="11.3935" />
+    <limit lower="-0.1745" upper="2.1817" effort="43.1" velocity="8.029" />
   </joint>
   <link name="right_arm_link_5">
     <inertial>
@@ -930,7 +930,7 @@
     <parent link="right_arm_link_4" />
     <child link="right_arm_link_5" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.0944" upper="2.0944" effort="29.53" velocity="22.787" />
+    <limit lower="-2.0944" upper="2.0944" effort="21.56" velocity="16.057" />
   </joint>
   <link name="right_arm_link_6">
     <inertial>
@@ -959,7 +959,7 @@
     <parent link="right_arm_link_5" />
     <child link="right_arm_link_6" />
     <axis xyz="0 0 1" />
-    <limit lower="-1.0472" upper="1.5708" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.8727" upper="1.501" effort="18.4" velocity="15.708" />
   </joint>
   <link name="right_arm_link_7">
     <inertial>
@@ -988,7 +988,7 @@
     <parent link="right_arm_link_6" />
     <child link="right_arm_link_7" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.8727" upper="0.8727" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.733" upper="0.733" effort="18.4" velocity="15.708" />
   </joint>
   <link name="right_arm_cam_link">
     <!-- <visual name="right_arm_cam_link_visual_1">
@@ -1013,10 +1013,38 @@
     <child link="right_arm_cam_link" />
     <axis xyz="0 0 0" />
   </joint>
-  <link name="right_hand_base_link" />
-  <joint name="right_hand_base_joint" type="fixed">
+  <link name="right_hand_transfer_link">
+    <inertial>
+      <origin xyz="-0.01E-03 -0.85E-03 6.25E-03" rpy="0 0 0" />
+      <mass value="43.94E-03" />
+      <inertia ixx="11319.65E-09" ixy="303.68E-09" ixz="-38.90E-09" iyy="7162.14E-09" iyz="-116.83E-09" izz="16552.05E-09" />
+    </inertial>
+    <visual name="hand_transfer_link_visual_1">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/common/hand_transfer_link.STL" scale="1 1 1" />
+      </geometry>
+      <material name="hand_transfer_link_visual_material_1">
+        <color rgba="0.867 0.91 1 1" />
+      </material>
+    </visual>
+    <collision name="hand_transfer_link_collision_1">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/common/hand_transfer_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_hand_transfer_joint" type="fixed">
     <origin xyz="0.058 0 0" rpy="0 1.5707963267948966 0" />
     <parent link="right_arm_link_7" />
+    <child link="right_hand_transfer_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="right_hand_base_link" />
+  <joint name="right_hand_base_joint" type="fixed">
+    <origin xyz="0.002702 -0.00112 0.0184" rpy="0 0 0" />
+    <parent link="right_hand_transfer_link" />
     <child link="right_hand_base_link" />
     <axis xyz="0 0 0" />
   </joint>
@@ -1028,132 +1056,162 @@
   </joint>
   <link name="right_hand_C_MC">
     <inertial>
-      <origin xyz="-0.00216 0.00536 0.04011" rpy="0 0 0" />
-      <mass value="0.6506" />
-      <inertia ixx="0.000674254" ixy="2.498E-06" ixz="-7.348E-06" iyy="0.000793354" iyz="-1.05749E-04" izz="0.000294753" />
+      <origin xyz="-0.00294 -0.00052 0.04252" rpy="0 0 0" />
+      <mass value="0.43593" />
+      <inertia ixx="0.00041399994" ixy="1.091281e-05" ixz="-6.323e-08" iyy="0.00027281583" iyz="-1.605438e-05" izz="0.00022909278" />
     </inertial>
-    <visual name="right_hand_C_MC_visual_1">
-      <origin xyz="2.146368852688622e-07 1.476378442916457e-07 8.346354789939836e-08" rpy="0 0 0" />
+    <visual name="body">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_hand_C_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_hand_C_MC_body.STL" />
       </geometry>
-      <material name="right_hand_C_MC_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_hand_C_MC_collision_1">
-      <origin xyz="2.146368852688622e-07 1.476378442916457e-07 8.346354789939836e-08" rpy="0 0 0" />
+    <visual name="pads">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_hand_C_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_hand_C_MC_pads.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="body">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_hand_C_MC_body.STL" />
+      </geometry>
+    </collision>
+    <collision name="pads">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_hand_C_MC_pads.STL" />
       </geometry>
     </collision>
   </link>
   <link name="right_thumb_CMC_VL">
     <inertial>
-      <origin xyz="-6.5E-4 2E-4 0" rpy="0 0 0" />
-      <mass value="2.5E-03" />
-      <inertia ixx="2.08E-7" ixy="1.853E-8" ixz="0" iyy="1.39E-7" iyz="0" izz="2.6E-7" />
+      <origin xyz="-0.00061 0.00091 0" rpy="0 0 0" />
+      <mass value="0.00452" />
+      <inertia ixx="0.0000002542" ixy="1.07e-09" ixz="-1e-11" iyy="0.00000020855" iyz="-0" izz="0.000000331" />
     </inertial>
-    <visual name="right_thumb_CMC_VL_visual_1">
-      <origin xyz="1.039632670160606e-07 1.52704387024194e-07 -2.121951128142285e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_CMC_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_CMC_VL.STL" />
       </geometry>
-      <material name="right_thumb_CMC_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_thumb_CMC_VL_collision_1">
-      <origin xyz="1.039632670160606e-07 1.52704387024194e-07 -2.121951128142285e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_CMC_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_CMC_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_thumb_CMC_FE" type="revolute">
-    <origin xyz="0.01 0.026 0.0214" rpy="3.141592653589793 0 1.5707963267948966" />
+    <origin xyz="0.008 0.018 0.016" rpy="3.141592653589793 0 1.5707963267948966" />
     <parent link="right_hand_C_MC" />
     <child link="right_thumb_CMC_VL" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.1745" upper="1.9199" effort="3.3" velocity="11.84076833" />
+    <limit lower="-0.17453293" upper="1.91986218" effort="3.3" velocity="11.84076833" />
   </joint>
   <link name="right_thumb_MC">
     <inertial>
-      <origin xyz="0.03643 -0.01024 0.00517" rpy="0 0 0" />
-      <mass value="0.13587" />
-      <inertia ixx="1.922E-05" ixy="-1.981E-08" ixz="5.1687E-07" iyy="4.3621E-05" iyz="-1.534E-06" izz="4.6191E-05" />
+      <origin xyz="0.03061 -0.00746 0.00468" rpy="0 0 0" />
+      <mass value="0.07688" />
+      <inertia ixx="0.00000782707" ixy="-1.62379e-06" ixz="-1.27084e-06" iyy="0.00001919543" iyz="-3.9603e-07" izz="0.00002031977" />
     </inertial>
-    <visual name="right_thumb_MC_visual_1">
-      <origin xyz="2.148938006429901e-07 9.615085527769907e-08 1.527047861493713e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_MC.STL" />
       </geometry>
-      <material name="right_thumb_MC_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_thumb_MC_collision_1">
-      <origin xyz="2.148938006429901e-07 9.615085527769907e-08 1.527047861493713e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_MC.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_thumb_CMC_AA" type="revolute">
-    <origin xyz="0 -0.005 0" rpy="-1.5707963267948966 0.7854 0" />
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0.69813 0" />
     <parent link="right_thumb_CMC_VL" />
     <child link="right_thumb_MC" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="3.3" velocity="11.84076833" />
+    <limit lower="-0.43633231" upper="0.43633231" effort="3.3" velocity="11.84076833" />
   </joint>
   <link name="right_thumb_MCP_VL">
     <inertial>
-      <origin xyz="-1.29E-09 -1.1E-10 0" rpy="0 0 0" />
-      <mass value="8E-5" />
-      <inertia ixx="6.4E-08" ixy="-1.61E-09" ixz="0" iyy="3.8E-08" iyz="0" izz="7.9E-08" />
+      <origin xyz="-0.00082 0.00037 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="1.7e-09" ixz="1e-11" iyy="0.000000107" iyz="1e-11" izz="0.00000017217" />
     </inertial>
-    <visual name="right_thumb_MCP_VL_visual_1">
-      <origin xyz="2.522823655537465e-07 2.609717337787032e-07 -1.183562793605208e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_MCP_VL.STL" />
       </geometry>
-      <material name="right_thumb_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_thumb_MCP_VL_collision_1">
-      <origin xyz="2.522823655537465e-07 2.609717337787032e-07 -1.183562793605208e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_thumb_MCP_FE" type="revolute">
-    <origin xyz="0.065 -0.006 0.010392" rpy="0.5236 0 0" />
+    <origin xyz="0.056 -0.0023941 0.0065778" rpy="0.32955 0.11725 -0.32955" />
     <parent link="right_thumb_MC" />
     <child link="right_thumb_MCP_VL" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.5236" upper="1.3963" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.5235988" upper="1.3962634" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_thumb_PP">
     <inertial>
-      <origin xyz="0.021256 -0.00095 -0.00092" rpy="0 0 0" />
-      <mass value="0.03078" />
-      <inertia ixx="1.255E-06" ixy="-4E-07" ixz="-4.267E-08" iyy="6.047E-06" iyz="2.004E-08" izz="5.915E-06" />
+      <origin xyz="0.01975 -0.0004 0.00633" rpy="0 0 0" />
+      <mass value="0.03419" />
+      <inertia ixx="0.00000191934" ixy="1.1088e-07" ixz="-1.16768e-06" iyy="0.0000050472" iyz="4.317e-08" izz="0.00000452844" />
     </inertial>
-    <visual name="right_thumb_PP_visual_1">
-      <origin xyz="2.522823654427242e-07 1.183553206829391e-07 2.609721684310173e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_PP_phalanx.STL" />
       </geometry>
-      <material name="right_thumb_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_thumb_PP_collision_1">
-      <origin xyz="2.522823654427242e-07 1.183553206829391e-07 2.609721684310173e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_thumb_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -1162,126 +1220,100 @@
     <parent link="right_thumb_MCP_VL" />
     <child link="right_thumb_PP" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.43633231" upper="0.43633231" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_thumb_DP">
     <inertial>
-      <origin xyz="0.00832 -0.0018 -0.00101" rpy="0 0 0" />
-      <mass value="0.00788" />
-      <inertia ixx="3.1462E-07" ixy="-1.026E-07" ixz="7.094E-08" iyy="1.038E-06" iyz="-1.4E-08" izz="1.05884E-06" />
+      <origin xyz="0.00615122418962859 -0.0029744763305563 -0.0003221779318873" rpy="0 0 0" />
+      <mass value="0.0065842616182285" />
+      <inertia ixx="1.5863790341199e-07" iyy="3.81610809002888e-07" izz="3.59018664917812e-07" ixy="6.65152696844783e-08" ixz="-1.0265364034775e-08" iyz="4.38702869399624e-09" />
     </inertial>
-    <visual name="right_thumb_DP_visual_1">
-      <origin xyz="2.522820656825076e-07 3.537703798794922e-07 -2.39871934343272e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_Visual_HB1_TH.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_DP_rigid.STL" />
       </geometry>
-      <material name="right_thumb_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_thumb_DP_collision_1">
-      <origin xyz="2.522820656825076e-07 3.537703798794922e-07 -2.39871934343272e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_Visual_HB1_TH.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_thumb_IP" type="revolute">
-    <origin xyz="0.039 0 0" rpy="1.5707963267948966 0 0" />
+    <origin xyz="0.032889 0 0.011971" rpy="1.5707963267948966 -0.34907 0" />
     <parent link="right_thumb_PP" />
     <child link="right_thumb_DP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
-  </joint>
-  <link name="right_thumb_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="right_thumb_elastomer_visual_1">
-      <origin xyz="-2.398728610464307e-07 -2.522824841255655e-07 -3.537694532873559e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_TH.STL" scale="1 1 1" />
-      </geometry>
-      <material name="right_thumb_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="right_thumb_elastomer_collision_1">
-      <origin xyz="-2.398728610464307e-07 -2.522824841255655e-07 -3.537694532873559e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_TH.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="right_thumb_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="right_thumb_DP" />
-    <child link="right_thumb_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="right_thumb_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="right_thumb_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.027611 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="right_thumb_elastomer" />
-    <child link="right_thumb_fingertip" />
-    <axis xyz="0 0 0" />
+    <limit lower="-0.5235988" upper="1.74532925" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="right_index_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="-5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00082 0.00037 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="1.7e-09" ixz="1e-11" iyy="0.000000107" iyz="1e-11" izz="0.00000017217" />
     </inertial>
-    <visual name="right_index_MCP_VL_visual_1">
-      <origin xyz="2.004122159338095e-07 1.556550273118518e-07 -2.090117978692518e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_MCP_VL.STL" />
       </geometry>
-      <material name="right_index_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_index_MCP_VL_collision_1">
-      <origin xyz="2.004122159338095e-07 1.556550273118518e-07 -2.090117978692518e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_index_MCP_FE" type="revolute">
-    <origin xyz="0.001 0.0303 0.0959" rpy="0 -1.5707963267948966 -1.5707963267948966" />
+    <origin xyz="0 0.031 0.078" rpy="1.8212 -1.2114 2.9066" />
     <parent link="right_hand_C_MC" />
     <child link="right_index_MCP_VL" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_index_PP">
     <inertial>
-      <origin xyz="0.027 5.5E-4 6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="3.29E-7" ixz="1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 -0.00036 0.0082" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="6.075e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="right_index_PP_visual_1">
-      <origin xyz="2.004122160448318e-07 2.090112261182719e-07 1.556557950588289e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_PP_phalanx.STL" />
       </geometry>
-      <material name="right_index_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_index_PP_collision_1">
-      <origin xyz="2.004122160448318e-07 2.090112261182719e-07 1.556557950588289e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -1290,155 +1322,144 @@
     <parent link="right_index_MCP_VL" />
     <child link="right_index_PP" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_index_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 -0.00072 0.00047" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="-9.159e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="-8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="right_index_MP_visual_1">
-      <origin xyz="2.004118765386309e-07 1.824021349239313e-07 -3.85603591279704e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_MP_phalanx.STL" />
       </geometry>
-      <material name="right_index_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_index_MP_collision_1">
-      <origin xyz="2.004118765386309e-07 1.824021349239313e-07 -3.85603591279704e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_index_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="1.5707963267948966 0 0" />
+    <origin xyz="0.042286 0 0.015391" rpy="1.5707963267948966 -0.34907 0" />
     <parent link="right_index_PP" />
     <child link="right_index_MP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="right_index_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.00555472559711534 -0.00250074099779416 -0.000277395303509586" rpy="0 0 0" />
+      <mass value="0.00521052622872438" />
+      <inertia ixx="1.04164754824155e-07" iyy="2.54471609697314e-07" izz="2.40188703355269e-07" ixy="4.37598170934522e-08" ixz="-5.62203186206272e-09" iyz="1.94821451045953e-09" />
     </inertial>
-    <visual name="right_index_DP_visual_1">
-      <origin xyz="2.004116491649555e-07 2.003283878782014e-07 -5.039576655707645e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_DP_rigid.STL" />
       </geometry>
-      <material name="right_index_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_index_DP_collision_1">
-      <origin xyz="2.004116491649555e-07 2.003283878782014e-07 -5.039576655707645e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_index_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0 0 0" />
     <parent link="right_index_MP" />
     <child link="right_index_DP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
-  </joint>
-  <link name="right_index_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="right_index_elastomer_visual_1">
-      <origin xyz="-5.039584017318965e-07 -2.004105339459272e-07 -2.003276517170693e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-      <material name="right_index_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="right_index_elastomer_collision_1">
-      <origin xyz="-5.039584017318965e-07 -2.004105339459272e-07 -2.003276517170693e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="right_index_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="right_index_DP" />
-    <child link="right_index_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="right_index_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="right_index_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.026009 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="right_index_elastomer" />
-    <child link="right_index_fingertip" />
-    <axis xyz="0 0 0" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
   <link name="right_middle_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="-5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00082 0.00037 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="1.7e-09" ixz="1e-11" iyy="0.000000107" iyz="1e-11" izz="0.00000017217" />
     </inertial>
-    <visual name="right_middle_MCP_VL_visual_1">
-      <origin xyz="1.210354038105876e-07 2.341886405632376e-07 -2.239559258182533e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_MCP_VL.STL" />
       </geometry>
-      <material name="right_middle_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_middle_MCP_VL_collision_1">
-      <origin xyz="1.210354038105876e-07 2.341886405632376e-07 -2.239559258182533e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_middle_MCP_FE" type="revolute">
-    <origin xyz="0 0.01 0.0989" rpy="0 -1.5707963267948966 -1.5707963267948966" />
+    <origin xyz="-0.002 0.01 0.085" rpy="1.5707963267948966 -1.2217 -3.141592653589793" />
     <parent link="right_hand_C_MC" />
     <child link="right_middle_MCP_VL" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_middle_PP">
     <inertial>
-      <origin xyz="0.027 5.5E-4 6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="3.29E-7" ixz="1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 -0.00036 0.0082" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="6.075e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="right_middle_PP_visual_1">
-      <origin xyz="1.210354039216099e-07 2.239550655966371e-07 2.341894632107433e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_PP_phalanx.STL" />
       </geometry>
-      <material name="right_middle_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_middle_PP_collision_1">
-      <origin xyz="1.210354039216099e-07 2.239550655966371e-07 2.341894632107433e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -1447,155 +1468,144 @@
     <parent link="right_middle_MCP_VL" />
     <child link="right_middle_PP" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_middle_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 -0.00072 0.00047" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="-9.159e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="-8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="right_middle_MP_visual_1">
-      <origin xyz="1.210350645264313e-07 2.609357481475616e-07 -4.005477192217666e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_MP_phalanx.STL" />
       </geometry>
-      <material name="right_middle_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_middle_MP_collision_1">
-      <origin xyz="1.210350645264313e-07 2.609357481475616e-07 -4.005477192217666e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_middle_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="1.5707963267948966 0 0" />
+    <origin xyz="0.042286 0 0.015391" rpy="1.5707963267948966 -0.34907 0" />
     <parent link="right_middle_PP" />
     <child link="right_middle_MP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="right_middle_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.00555472559711534 -0.00250074099779416 -0.000277395303509586" rpy="0 0 0" />
+      <mass value="0.00521052622872438" />
+      <inertia ixx="1.04164754824155e-07" iyy="2.54471609697314e-07" izz="2.40188703355269e-07" ixy="4.37598170934522e-08" ixz="-5.62203186206273e-09" iyz="1.94821451045953e-09" />
     </inertial>
-    <visual name="right_middle_DP_visual_1">
-      <origin xyz="1.210348370417336e-07 2.788620011018317e-07 -5.18901793519766e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_DP_rigid.STL" />
       </geometry>
-      <material name="right_middle_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_middle_DP_collision_1">
-      <origin xyz="1.210348370417336e-07 2.788620011018317e-07 -5.18901793519766e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_middle_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0 0 0" />
     <parent link="right_middle_MP" />
     <child link="right_middle_DP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
-  </joint>
-  <link name="right_middle_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="right_middle_elastomer_visual_1">
-      <origin xyz="-5.18901793519766e-07 -1.210348369307113e-07 -2.788620011018317e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-      <material name="right_middle_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="right_middle_elastomer_collision_1">
-      <origin xyz="-5.18901793519766e-07 -1.210348369307113e-07 -2.788620011018317e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="right_middle_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="right_middle_DP" />
-    <child link="right_middle_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="right_middle_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="right_middle_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0260092574262507 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="right_middle_elastomer" />
-    <child link="right_middle_fingertip" />
-    <axis xyz="0 0 0" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
   <link name="right_ring_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="-5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00082 0.00037 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="1.7e-09" ixz="1e-11" iyy="0.000000107" iyz="1e-11" izz="0.00000017217" />
     </inertial>
-    <visual name="right_ring_MCP_VL_visual_1">
-      <origin xyz="4.941906850408628e-08 3.040991133629323e-07 -1.959017298380772e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_MCP_VL.STL" />
       </geometry>
-      <material name="right_ring_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_ring_MCP_VL_collision_1">
-      <origin xyz="4.941906850408628e-08 3.040991133629323e-07 -1.959017298380772e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_ring_MCP_FE" type="revolute">
-    <origin xyz="0.0015 -0.0103 0.0929" rpy="0 -1.5707963267948966 -1.5707963267948966" />
+    <origin xyz="0 -0.011 0.081" rpy="1.3204 -1.2114 -2.9066" />
     <parent link="right_hand_C_MC" />
     <child link="right_ring_MCP_VL" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_ring_PP">
     <inertial>
-      <origin xyz="0.027 5.5E-4 6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="3.29E-7" ixz="1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 -0.00036 0.0082" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="6.075e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="right_ring_PP_visual_1">
-      <origin xyz="4.941906850408628e-08 1.959006128149365e-07 3.040998329817413e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_PP_phalanx.STL" />
       </geometry>
-      <material name="right_ring_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_ring_PP_collision_1">
-      <origin xyz="4.941906850408628e-08 1.959006128149365e-07 3.040998329817413e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -1604,184 +1614,144 @@
     <parent link="right_ring_MCP_VL" />
     <child link="right_ring_PP" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_ring_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 -0.00072 0.00047" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="-9.159e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="-8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="right_ring_MP_visual_1">
-      <origin xyz="4.941872921992996e-08 3.308462209750118e-07 -3.724935232624071e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_MP_phalanx.STL" />
       </geometry>
-      <material name="right_ring_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_ring_MP_collision_1">
-      <origin xyz="4.941872921992996e-08 3.308462209750118e-07 -3.724935232624071e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_ring_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="1.5707963267948966 0 0" />
+    <origin xyz="0.042286 0 0.015391" rpy="1.5707963267948966 -0.34907 0" />
     <parent link="right_ring_PP" />
     <child link="right_ring_MP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="right_ring_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.00555472559665784 -0.00250061877136469 -0.000267061599305236" rpy="0 0 0" />
+      <mass value="0.00521052624028864" />
+      <inertia ixx="1.04197256352637e-07" iyy="2.54502842245935e-07" izz="2.40189970758874e-07" ixy="4.37570702966508e-08" ixz="-5.85496899557965e-09" iyz="1.88865819530727e-09" />
     </inertial>
-    <visual name="right_ring_DP_visual_1">
-      <origin xyz="4.941850173523221e-08 3.487724739292819e-07 -4.908475975534676e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_DP_rigid.STL" />
       </geometry>
-      <material name="right_ring_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_ring_DP_collision_1">
-      <origin xyz="4.941850173523221e-08 3.487724739292819e-07 -4.908475975534676e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_ring_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0.024163 0 0" />
     <parent link="right_ring_MP" />
     <child link="right_ring_DP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
-  </joint>
-  <link name="right_ring_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="right_ring_elastomer_visual_1">
-      <origin xyz="-4.908477790749322e-07 -4.941797981938834e-08 -3.487722924078174e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-      <material name="right_ring_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="right_ring_elastomer_collision_1">
-      <origin xyz="-4.908477790749322e-07 -4.941797981938834e-08 -3.487722924078174e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="right_ring_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="right_ring_DP" />
-    <child link="right_ring_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="right_ring_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="right_ring_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0260092574262503 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="right_ring_elastomer" />
-    <child link="right_ring_fingertip" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="right_pinky_MC">
-    <inertial>
-      <origin xyz="0.011502 0.005621 -0.030192" rpy="0 0 0" />
-      <mass value="0.123347" />
-      <inertia ixx="3.7226182E-05" ixy="-3.3554E-08" ixz="7.90639E-07" iyy="4.4739532E-05" iyz="1.01988E-06" izz="1.7056534E-05" />
-    </inertial>
-    <visual name="right_pinky_MC_visual_1">
-      <origin xyz="-3.414931191159098e-07 1.371437907404793e-07 1.99100970155186e-08" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_pinky_MC_visual.STL" scale="1 1 1" />
-      </geometry>
-      <material name="right_pinky_MC_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
-      </material>
-    </visual>
-    <collision name="right_pinky_MC_collision_1">
-      <origin xyz="-3.414931191159098e-07 1.371437907404793e-07 1.99100970155186e-08" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_pinky_MC_visual.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="right_pinky_CMC" type="revolute">
-    <origin xyz="0.01136 -0.0263 0.0869" rpy="0 0 3.141592653589793" />
-    <parent link="right_hand_C_MC" />
-    <child link="right_pinky_MC" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="0.2618" effort="0.5285" velocity="35.07416159" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
   <link name="right_pinky_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="-5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00082 0.00037 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="1.7e-09" ixz="1e-11" iyy="0.000000107" iyz="1e-11" izz="0.00000017217" />
     </inertial>
-    <visual name="right_pinky_MCP_VL_visual_1">
-      <origin xyz="1.139420668927471e-08 3.59123837417874e-07 -1.67852952745462e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_MCP_VL.STL" />
       </geometry>
-      <material name="right_pinky_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_pinky_MCP_VL_collision_1">
-      <origin xyz="1.139420668927471e-08 3.59123837417874e-07 -1.67852952745462e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_pinky_MCP_FE" type="revolute">
-    <origin xyz="0.00836 0.0048 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="right_pinky_MC" />
+    <origin xyz="0.002 -0.031 0.073" rpy="1.0948 -1.1821 -2.6964" />
+    <parent link="right_hand_C_MC" />
     <child link="right_pinky_MCP_VL" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_pinky_PP">
     <inertial>
-      <origin xyz="0.027 5.5E-4 6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="3.29E-7" ixz="1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 -0.00036 0.0082" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="6.075e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="right_pinky_PP_visual_1">
-      <origin xyz="1.139420680029701e-08 1.678516335784641e-07 3.591244539524752e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_PP_phalanx.STL" />
       </geometry>
-      <material name="right_pinky_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_pinky_PP_collision_1">
-      <origin xyz="1.139420680029701e-08 1.678516335784641e-07 3.591244539524752e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -1790,85 +1760,213 @@
     <parent link="right_pinky_MCP_VL" />
     <child link="right_pinky_PP" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="right_pinky_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 -0.00072 0.00047" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="-9.159e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="-8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="right_pinky_MP_visual_1">
-      <origin xyz="1.139382466153194e-08 4.279919784688779e-07 -3.444440774130753e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_MP_phalanx.STL" />
       </geometry>
-      <material name="right_pinky_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_pinky_MP_collision_1">
-      <origin xyz="1.139382466153194e-08 4.279919784688779e-07 -3.444440774130753e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__right_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_pinky_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="1.5707963267948966 0 0" />
+    <origin xyz="0.042286 0 0.015391" rpy="1.5707963267948966 -0.34907 0" />
     <parent link="right_pinky_PP" />
     <child link="right_pinky_MP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="right_pinky_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.00555472559711534 -0.00250074099779416 -0.000277395303509586" rpy="0 0 0" />
+      <mass value="0.00521052622872438" />
+      <inertia ixx="1.04164754824155e-07" iyy="2.54471609697314e-07" izz="2.40188703355269e-07" ixy="4.37598170934522e-08" ixz="-5.62203186206272e-09" iyz="1.94821451045954e-09" />
     </inertial>
-    <visual name="right_pinky_DP_visual_1">
-      <origin xyz="1.139356853308016e-08 4.74148285800613e-07 -4.627977035348563e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_DP_rigid.STL" />
       </geometry>
-      <material name="right_pinky_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_pinky_DP_collision_1">
-      <origin xyz="1.139356853308016e-08 4.74148285800613e-07 -4.627977035348563e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="right_pinky_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0 0 0" />
     <parent link="right_pinky_MP" />
     <child link="right_pinky_DP" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
-  <link name="right_pinky_elastomer">
+  <!-- Estimated elastomer inertia; DP + elastomer preserve the original measured aggregate. -->
+  <link name="right_thumb_elastomer">
     <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
+      <origin xyz="-1.90165709176889e-07 -0.0160220464475924 -0.00174568009045315" rpy="0 0 0" />
+      <mass value="0.0022557383817715" />
+      <inertia ixx="8.41668930392667e-08" iyy="6.09538998136429e-08" izz="9.89644390599757e-08" ixy="3.63977351706709e-12" ixz="3.07773367491461e-12" iyz="1.8476236452808e-08" />
     </inertial>
-    <visual name="right_pinky_elastomer_visual_1">
-      <origin xyz="-4.627977453625087e-07 -1.139361027746588e-08 -4.741482439729605e-07" rpy="0 0 0" />
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_elastomer.STL" />
       </geometry>
-      <material name="right_pinky_elastomer_visual_material_1">
-        <color rgba="0.1 1 0.2 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="right_pinky_elastomer_collision_1">
-      <origin xyz="-4.627977453625087e-07 -1.139361027746588e-08 -4.741482439729605e-07" rpy="0 0 0" />
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_right_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_thumb_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_thumb_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="right_thumb_DP" />
+    <child link="right_thumb_elastomer" />
+  </joint>
+  <!-- Estimated elastomer inertia; DP + elastomer preserve the original measured aggregate. -->
+  <link name="right_index_elastomer">
+    <inertial>
+      <origin xyz="2.89271092786451e-07 -0.0150961130412966 -0.00133484216668801" rpy="0 0 0" />
+      <mass value="0.00166947377127562" />
+      <inertia ixx="5.43744787226915e-08" iyy="3.55162917305308e-08" izz="6.04654607147525e-08" ixy="-2.70069495222093e-12" ixz="1.31519088174085e-12" iyz="1.1622644016251e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_index_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_index_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="right_index_DP" />
+    <child link="right_index_elastomer" />
+  </joint>
+  <!-- Estimated elastomer inertia; DP + elastomer preserve the original measured aggregate. -->
+  <link name="right_middle_elastomer">
+    <inertial>
+      <origin xyz="2.89271092786451e-07 -0.0150961130412966 -0.00133484216668801" rpy="0 0 0" />
+      <mass value="0.00166947377127562" />
+      <inertia ixx="5.43744787226915e-08" iyy="3.55162917305308e-08" izz="6.04654607147524e-08" ixy="-2.70069495222093e-12" ixz="1.31519088174085e-12" iyz="1.1622644016251e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_middle_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_middle_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="right_middle_DP" />
+    <child link="right_middle_elastomer" />
+  </joint>
+  <!-- Estimated elastomer inertia; DP + elastomer preserve the original measured aggregate. -->
+  <link name="right_ring_elastomer">
+    <inertial>
+      <origin xyz="-3.19628283434135e-05 -0.0150961129889469 -0.00133446071734945" rpy="0 0 0" />
+      <mass value="0.00166947375971136" />
+      <inertia ixx="5.43780973533014e-08" iyy="3.55162894802179e-08" izz="6.04618433883403e-08" ixy="2.78109224691942e-10" ixz="1.48433849616458e-10" iyz="1.16193141284714e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_ring_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_ring_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="right_ring_DP" />
+    <child link="right_ring_elastomer" />
+  </joint>
+  <!-- Estimated elastomer inertia; DP + elastomer preserve the original measured aggregate. -->
+  <link name="right_pinky_elastomer">
+    <inertial>
+      <origin xyz="2.89271092786502e-07 -0.0150961130412966 -0.00133484216668801" rpy="0 0 0" />
+      <mass value="0.00166947377127562" />
+      <inertia ixx="5.43744787226915e-08" iyy="3.55162917305308e-08" izz="6.04654607147525e-08" ixy="-2.70069495222008e-12" ixz="1.31519088174076e-12" iyz="1.1622644016251e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_R_meshes/right_pinky_elastomer.STL" />
       </geometry>
     </collision>
   </link>
@@ -1876,20 +1974,36 @@
     <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
     <parent link="right_pinky_DP" />
     <child link="right_pinky_elastomer" />
-    <axis xyz="0 0 0" />
   </joint>
-  <link name="right_pinky_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
+  <link name="right_thumb_fingertip" />
+  <joint name="right_thumb_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.0267404429324167 0 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    <parent link="right_thumb_DP" />
+    <child link="right_thumb_fingertip" />
+  </joint>
+  <link name="right_index_fingertip" />
+  <joint name="right_index_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.0249664932570849 0 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    <parent link="right_index_DP" />
+    <child link="right_index_fingertip" />
+  </joint>
+  <link name="right_middle_fingertip" />
+  <joint name="right_middle_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.0249664932570849 0 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    <parent link="right_middle_DP" />
+    <child link="right_middle_fingertip" />
+  </joint>
+  <link name="right_ring_fingertip" />
+  <joint name="right_ring_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.0249664932600074 0 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    <parent link="right_ring_DP" />
+    <child link="right_ring_fingertip" />
+  </joint>
+  <link name="right_pinky_fingertip" />
   <joint name="right_pinky_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.026009 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="right_pinky_elastomer" />
+    <origin xyz="0.0249664932570849 0 0" rpy="1.5707963267948966 0 1.5707963267948966" />
+    <parent link="right_pinky_DP" />
     <child link="right_pinky_fingertip" />
-    <axis xyz="0 0 0" />
   </joint>
   <link name="left_arm_link_1">
     <inertial>
@@ -2005,7 +2119,7 @@
     <parent link="left_arm_link_3" />
     <child link="left_arm_link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.1745" upper="2.2689" effort="59.06" velocity="11.3935" />
+    <limit lower="-0.1745" upper="2.1817" effort="43.1" velocity="8.029" />
   </joint>
   <link name="left_arm_link_5">
     <inertial>
@@ -2034,7 +2148,7 @@
     <parent link="left_arm_link_4" />
     <child link="left_arm_link_5" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.0944" upper="2.0944" effort="29.53" velocity="22.787" />
+    <limit lower="-2.0944" upper="2.0944" effort="21.56" velocity="16.057" />
   </joint>
   <link name="left_arm_link_6">
     <inertial>
@@ -2063,7 +2177,7 @@
     <parent link="left_arm_link_5" />
     <child link="left_arm_link_6" />
     <axis xyz="0 0 1" />
-    <limit lower="-1.0472" upper="1.5708" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.8727" upper="1.501" effort="18.4" velocity="15.708" />
   </joint>
   <link name="left_arm_link_7">
     <inertial>
@@ -2092,7 +2206,7 @@
     <parent link="left_arm_link_6" />
     <child link="left_arm_link_7" />
     <axis xyz="0 0 1" />
-    <limit lower="-0.8727" upper="0.8727" effort="25.2" velocity="26.7035" />
+    <limit lower="-0.733" upper="0.733" effort="18.4" velocity="15.708" />
   </joint>
   <link name="left_arm_cam_link">
     <!-- <visual name="left_arm_cam_link_visual_1">
@@ -2117,10 +2231,38 @@
     <child link="left_arm_cam_link" />
     <axis xyz="0 0 0" />
   </joint>
-  <link name="left_hand_base_link" />
-  <joint name="left_hand_base_joint" type="fixed">
+  <link name="left_hand_transfer_link">
+    <inertial>
+      <origin xyz="-0.01E-03 -0.85E-03 6.25E-03" rpy="0 0 0" />
+      <mass value="43.94E-03" />
+      <inertia ixx="11319.65E-09" ixy="303.68E-09" ixz="-38.90E-09" iyy="7162.14E-09" iyz="-116.83E-09" izz="16552.05E-09" />
+    </inertial>
+    <visual name="left_hand_transfer_link_visual_1">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/common/hand_transfer_link.STL" scale="1 1 1" />
+      </geometry>
+      <material name="left_hand_transfer_link_visual_material_1">
+        <color rgba="0.867 0.91 1 1" />
+      </material>
+    </visual>
+    <collision name="left_hand_transfer_link_collision_1">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/common/hand_transfer_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_transfer_joint" type="fixed">
     <origin xyz="0.058 0 0" rpy="0 -1.5707963267948966 3.141592653589793" />
     <parent link="left_arm_link_7" />
+    <child link="left_hand_transfer_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_base_link" />
+  <joint name="left_hand_base_joint" type="fixed">
+    <origin xyz="0.002702 0.00112 0.0184" rpy="0 0 0" />
+    <parent link="left_hand_transfer_link" />
     <child link="left_hand_base_link" />
     <axis xyz="0 0 0" />
   </joint>
@@ -2132,132 +2274,162 @@
   </joint>
   <link name="left_hand_C_MC">
     <inertial>
-      <origin xyz="-0.00216 -0.00536 0.04011" rpy="0 0 0" />
-      <mass value="0.6506" />
-      <inertia ixx="0.000674245" ixy="-2.498E-06" ixz="-7.348E-06" iyy="0.000793354" iyz="1.05749E-04" izz="0.000294753" />
+      <origin xyz="-0.0029399999999999999 0.00051999999999999995 0.042520000000000002" rpy="0 0 0" />
+      <mass value="0.43593" />
+      <inertia ixx="0.00041399994" ixy="-1.0912810000000001e-05" ixz="-6.323e-08" iyy="0.00027281583" iyz="1.6054379999999999e-05" izz="0.00022909278" />
     </inertial>
-    <visual name="left_hand_C_MC_visual_1">
-      <origin xyz="-2.192382892791619e-07 -2.206424419050177e-07 -4.838108745575109e-08" rpy="0 0 0" />
+    <visual name="body">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_hand_C_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_hand_C_MC_body.STL" />
       </geometry>
-      <material name="left_hand_C_MC_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_hand_C_MC_collision_1">
-      <origin xyz="-2.192382892791619e-07 -2.206424419050177e-07 -4.838108745575109e-08" rpy="0 0 0" />
+    <visual name="pads">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_hand_C_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_hand_C_MC_pads.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="body">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_hand_C_MC_body.STL" />
+      </geometry>
+    </collision>
+    <collision name="pads">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_hand_C_MC_pads.STL" />
       </geometry>
     </collision>
   </link>
   <link name="left_thumb_CMC_VL">
     <inertial>
-      <origin xyz="-6.5E-4 -2E-4 0" rpy="0 0 0" />
-      <mass value="2.5E-03" />
-      <inertia ixx="2.08E-7" ixy="-1.853E-8" ixz="0" iyy="1.39E-7" iyz="0" izz="2.6E-7" />
+      <origin xyz="-0.00060999999999999997 -0.00091 0" rpy="0 0 0" />
+      <mass value="0.00452" />
+      <inertia ixx="0.0000002542" ixy="-1.07e-09" ixz="-1e-11" iyy="0.00000020855" iyz="0" izz="0.000000331" />
     </inertial>
-    <visual name="left_thumb_CMC_VL_visual_1">
-      <origin xyz="2.221819695169547e-07 -3.294370459760998e-07 6.854196432648507e-09" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_CMC_VL.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_CMC_VL.STL" />
       </geometry>
-      <material name="left_thumb_CMC_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_thumb_CMC_VL_collision_1">
-      <origin xyz="2.221819695169547e-07 -3.294370459760998e-07 6.854196432648507e-09" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_CMC_VL.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_CMC_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_thumb_CMC_FE" type="revolute">
-    <origin xyz="0.01 -0.026 0.0214" rpy="0 0 -1.5707963267948966" />
+    <origin xyz="0.0080000000000000002 -0.017999999999999999 0.016" rpy="-3.141592653589793 0 -1.5707963267948966" />
     <parent link="left_hand_C_MC" />
     <child link="left_thumb_CMC_VL" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.1745" upper="1.9199" effort="3.3" velocity="11.84076833" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.17453293" upper="1.91986218" effort="3.3" velocity="11.84076833" />
   </joint>
   <link name="left_thumb_MC">
     <inertial>
-      <origin xyz="0.03643 -0.01024 -0.00517" rpy="0 0 0" />
-      <mass value="0.13587" />
-      <inertia ixx="1.922E-05" ixy="-1.981E-08" ixz="-5.1687E-07" iyy="4.3621E-05" iyz="1.534E-06" izz="4.6191E-05" />
+      <origin xyz="0.030609999999999998 0.0074599999999999996 0.0046800000000000001" rpy="0 0 0" />
+      <mass value="0.07688" />
+      <inertia ixx="0.00000782707" ixy="1.62379e-06" ixz="-1.27084e-06" iyy="0.00001919543" iyz="3.9602999999999998e-07" izz="0.00002031977" />
     </inertial>
-    <visual name="left_thumb_MC_visual_1">
-      <origin xyz="1.446418131934024e-07 -1.395698546735602e-07 3.294375125473259e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_MC.STL" />
       </geometry>
-      <material name="left_thumb_MC_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_thumb_MC_collision_1">
-      <origin xyz="1.446418131934024e-07 -1.395698546735602e-07 3.294375125473259e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_MC_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_MC.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_thumb_CMC_AA" type="revolute">
-    <origin xyz="0 -0.005 0" rpy="1.5707963267948966 -0.7854 0" />
+    <origin xyz="0 0 0" rpy="1.5707963267948966 0.69813000000000003 0" />
     <parent link="left_thumb_CMC_VL" />
     <child link="left_thumb_MC" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="3.3" velocity="11.84076833" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.43633231" upper="0.43633231" effort="3.3" velocity="11.84076833" />
   </joint>
   <link name="left_thumb_MCP_VL">
     <inertial>
-      <origin xyz="-1.29E-09 1.1E-10 0" rpy="0 0 0" />
-      <mass value="8E-5" />
-      <inertia ixx="6.4E-08" ixy="1.61E-09" ixz="0" iyy="3.8E-08" iyz="0" izz="7.9E-08" />
+      <origin xyz="-0.00081999999999999998 -0.00036999999999999999 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="-1.6999999999999999e-09" ixz="1e-11" iyy="0.000000107" iyz="-9.9999999999999994e-12" izz="0.00000017217" />
     </inertial>
-    <visual name="left_thumb_MCP_VL_visual_1">
-      <origin xyz="1.960810739332075e-07 -2.605947670986097e-07 4.9415452094137e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_MCP_VL.STL" />
       </geometry>
-      <material name="left_thumb_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_thumb_MCP_VL_collision_1">
-      <origin xyz="1.960810739332075e-07 -2.605947670986097e-07 4.9415452094137e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_thumb_MCP_FE" type="revolute">
-    <origin xyz="0.065 -0.006 -0.010392" rpy="-0.5236 0 0" />
+    <origin xyz="0.056000000000000001 0.0023941000000000001 0.0065778" rpy="-0.32955000000000001 0.11724999999999999 0.32955000000000001" />
     <parent link="left_thumb_MC" />
     <child link="left_thumb_MCP_VL" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.5236" upper="1.3963" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.3962634" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_thumb_PP">
     <inertial>
-      <origin xyz="0.021256 -0.00095 0.00092" rpy="0 0 0" />
-      <mass value="0.03078" />
-      <inertia ixx="1.255E-06" ixy="-4E-07" ixz="4.267E-08" iyy="6.047E-06" iyz="-2.004E-08" izz="5.915E-06" />
+      <origin xyz="0.01975 0.00040000000000000002 0.0063299999999999997" rpy="0 0 0" />
+      <mass value="0.03419" />
+      <inertia ixx="0.00000191934" ixy="-1.1088e-07" ixz="-1.16768e-06" iyy="0.0000050472" iyz="-4.3170000000000002e-08" izz="0.00000452844" />
     </inertial>
-    <visual name="left_thumb_PP_visual_1">
-      <origin xyz="1.960810738221852e-07 4.941554781479063e-07 2.605929521060091e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_PP_phalanx.STL" />
       </geometry>
-      <material name="left_thumb_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_thumb_PP_collision_1">
-      <origin xyz="1.960810738221852e-07 4.941554781479063e-07 2.605929521060091e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_thumb_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -2265,127 +2437,101 @@
     <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
     <parent link="left_thumb_MCP_VL" />
     <child link="left_thumb_PP" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.43633231" upper="0.43633231" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_thumb_DP">
     <inertial>
-      <origin xyz="0.00832 -0.0018 -0.00101" rpy="0 0 0" />
-      <mass value="0.00988" />
-      <inertia ixx="3.1462E-07" ixy="-1.026E-07" ixz="7.094E-08" iyy="1.038E-06" iyz="-1.4E-08" izz="1.05884E-06" />
+      <origin xyz="0.00615122418962859 0.0029744763305563 -0.00032217793188730001" rpy="0 0 0" />
+      <mass value="0.0065842616182285" />
+      <inertia ixx="1.5863790341199e-07" iyy="3.81610809002888e-07" izz="3.59018664917812e-07" ixy="-6.6515269684478305e-08" ixz="-1.0265364034775e-08" iyz="-4.3870286939962403e-09" />
     </inertial>
-    <visual name="left_thumb_DP_visual_1">
-      <origin xyz="1.960806980672025e-07 -2.235899990710166e-07 6.613372945107887e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_Visual_HB1_TH.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_DP_rigid.STL" />
       </geometry>
-      <material name="left_thumb_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_thumb_DP_collision_1">
-      <origin xyz="1.960806980672025e-07 -2.235899990710166e-07 6.613372945107887e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_Visual_HB1_TH.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_thumb_IP" type="revolute">
-    <origin xyz="0.039 0 0" rpy="-1.5707963267948966 0 0" />
+    <origin xyz="0.032889000000000002 0 0.011971000000000001" rpy="-1.5707963267948966 -0.34906999999999999 0" />
     <parent link="left_thumb_PP" />
     <child link="left_thumb_DP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
-  </joint>
-  <link name="left_thumb_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="left_thumb_elastomer_visual_1">
-      <origin xyz="6.613372944552776e-07 -1.960806980672025e-07 2.235899989599943e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_TH.STL" scale="1 1 1" />
-      </geometry>
-      <material name="left_thumb_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="left_thumb_elastomer_collision_1">
-      <origin xyz="6.613372944552776e-07 -1.960806980672025e-07 2.235899989599943e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_TH.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_thumb_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="left_thumb_DP" />
-    <child link="left_thumb_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="left_thumb_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="left_thumb_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0276109346321216 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="left_thumb_elastomer" />
-    <child link="left_thumb_fingertip" />
-    <axis xyz="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.74532925" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="left_index_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 -1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00081999999999999998 -0.00036999999999999999 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="-1.6999999999999999e-09" ixz="1e-11" iyy="0.000000107" iyz="-9.9999999999999994e-12" izz="0.00000017217" />
     </inertial>
-    <visual name="left_index_MCP_VL_visual_1">
-      <origin xyz="2.847197446698146e-07 -3.689693972297459e-07 1.402929340824088e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_MCP_VL.STL" />
       </geometry>
-      <material name="left_index_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_index_MCP_VL_collision_1">
-      <origin xyz="2.847197446698146e-07 -3.689693972297459e-07 1.402929340824088e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_index_MCP_FE" type="revolute">
-    <origin xyz="0.001 -0.0303 0.0959" rpy="0 -1.5707963267948966 -1.5707963267948966" />
+    <origin xyz="0 -0.031 0.078" rpy="-1.8211999999999999 -1.2114 -2.9066000000000001" />
     <parent link="left_hand_C_MC" />
     <child link="left_index_MCP_VL" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_index_PP">
     <inertial>
-      <origin xyz="0.027 -5.5E-4 -6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="-3.29E-7" ixz="-1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 0.00036000000000000002 0.0082000000000000007" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="-1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="-6.0749999999999998e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="left_index_PP_visual_1">
-      <origin xyz="2.847197447808369e-07 1.402942893663495e-07 3.689688819474846e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_PP_phalanx.STL" />
       </geometry>
-      <material name="left_index_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_index_PP_collision_1">
-      <origin xyz="2.847197447808369e-07 1.402942893663495e-07 3.689688819474846e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -2393,156 +2539,145 @@
     <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
     <parent link="left_index_MCP_VL" />
     <child link="left_index_PP" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_index_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 0.00072000000000000005 0.00046999999999999999" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="9.1590000000000002e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="left_index_MP_visual_1">
-      <origin xyz="2.847194104926842e-07 -3.84329578939635e-07 3.168889954677234e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_MP_phalanx.STL" />
       </geometry>
-      <material name="left_index_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_index_MP_collision_1">
-      <origin xyz="2.847194104926842e-07 -3.84329578939635e-07 3.168889954677234e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_index_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="-1.5707963267948966 0 0" />
+    <origin xyz="0.042285999999999997 0 0.015391" rpy="-1.5707963267948966 -0.34906999999999999 0" />
     <parent link="left_index_PP" />
     <child link="left_index_MP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="left_index_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.0055547255971153398 0.0025007409977941598 -0.000277395303509586" rpy="0 0 0" />
+      <mass value="0.00521052622872438" />
+      <inertia ixx="1.04164754824155e-07" iyy="2.54471609697314e-07" izz="2.40188703355269e-07" ixy="-4.3759817093452199e-08" ixz="-5.62203186206272e-09" iyz="-1.9482145104595301e-09" />
     </inertial>
-    <visual name="left_index_DP_visual_1">
-      <origin xyz="2.847191865607002e-07 -3.94624168814639e-07 4.352459302275902e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_DP_rigid.STL" />
       </geometry>
-      <material name="left_index_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_index_DP_collision_1">
-      <origin xyz="2.847191865607002e-07 -3.94624168814639e-07 4.352459302275902e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_index_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0 0 0" />
     <parent link="left_index_MP" />
     <child link="left_index_DP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
-  </joint>
-  <link name="left_index_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="left_index_elastomer_visual_1">
-      <origin xyz="4.352459302345291e-07 -2.847191867827448e-07 3.946241688423946e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-      <material name="left_index_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="left_index_elastomer_collision_1">
-      <origin xyz="4.352459302345291e-07 -2.847191867827448e-07 3.946241688423946e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_index_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="left_index_DP" />
-    <child link="left_index_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="left_index_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="left_index_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0260092574262508 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="left_index_elastomer" />
-    <child link="left_index_fingertip" />
-    <axis xyz="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
   <link name="left_middle_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 -1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00081999999999999998 -0.00036999999999999999 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="-1.6999999999999999e-09" ixz="1e-11" iyy="0.000000107" iyz="-9.9999999999999994e-12" izz="0.00000017217" />
     </inertial>
-    <visual name="left_middle_MCP_VL_visual_1">
-      <origin xyz="6.265958873985511e-08 -2.90719100487502e-07 1.775197990133703e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_MCP_VL.STL" />
       </geometry>
-      <material name="left_middle_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_middle_MCP_VL_collision_1">
-      <origin xyz="6.265958873985511e-08 -2.90719100487502e-07 1.775197990133703e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_middle_MCP_FE" type="revolute">
-    <origin xyz="0 -0.01 0.0989" rpy="0 -1.5707963267948966 -1.5707963267948966" />
+    <origin xyz="-0.002 -0.01 0.085000000000000006" rpy="-1.5707963267948966 -1.2217 3.141592653589793" />
     <parent link="left_hand_C_MC" />
     <child link="left_middle_MCP_VL" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_middle_PP">
     <inertial>
-      <origin xyz="0.027 -5.5E-4 -6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="-3.29E-7" ixz="-1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 0.00036000000000000002 0.0082000000000000007" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="-1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="-6.0749999999999998e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="left_middle_PP_visual_1">
-      <origin xyz="6.265958873985511e-08 1.775208668883255e-07 2.907184483980085e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_PP_phalanx.STL" />
       </geometry>
-      <material name="left_middle_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_middle_PP_collision_1">
-      <origin xyz="6.265958873985511e-08 1.775208668883255e-07 2.907184483980085e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -2550,156 +2685,145 @@
     <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
     <parent link="left_middle_MCP_VL" />
     <child link="left_middle_PP" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_middle_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 0.00072000000000000005 0.00046999999999999999" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="9.1590000000000002e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="left_middle_MP_visual_1">
-      <origin xyz="6.26592545627247e-08 -3.060792821973912e-07 3.541158604195016e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_MP_phalanx.STL" />
       </geometry>
-      <material name="left_middle_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_middle_MP_collision_1">
-      <origin xyz="6.26592545627247e-08 -3.060792821973912e-07 3.541158604195016e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_middle_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="-1.5707963267948966 0 0" />
+    <origin xyz="0.042285999999999997 0 0.015391" rpy="-1.5707963267948966 -0.34906999999999999 0" />
     <parent link="left_middle_PP" />
     <child link="left_middle_MP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="left_middle_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.0055547255971153398 0.0025007409977941598 -0.000277395303509586" rpy="0 0 0" />
+      <mass value="0.00521052622872438" />
+      <inertia ixx="1.04164754824155e-07" iyy="2.54471609697314e-07" izz="2.40188703355269e-07" ixy="-4.3759817093452199e-08" ixz="-5.62203186206273e-09" iyz="-1.9482145104595301e-09" />
     </inertial>
-    <visual name="left_middle_DP_visual_1">
-      <origin xyz="6.265903074176293e-08 -3.163738720723952e-07 4.724727951793684e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_DP_rigid.STL" />
       </geometry>
-      <material name="left_middle_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_middle_DP_collision_1">
-      <origin xyz="6.265903074176293e-08 -3.163738720723952e-07 4.724727951793684e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_middle_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0 0 0" />
     <parent link="left_middle_MP" />
     <child link="left_middle_DP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
-  </joint>
-  <link name="left_middle_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="left_middle_elastomer_visual_1">
-      <origin xyz="4.724727951793684e-07 -6.265903074176293e-08 3.163738720723952e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-      <material name="left_middle_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="left_middle_elastomer_collision_1">
-      <origin xyz="4.724727951793684e-07 -6.265903074176293e-08 3.163738720723952e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_middle_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="left_middle_DP" />
-    <child link="left_middle_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="left_middle_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="left_middle_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0260092574262507 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="left_middle_elastomer" />
-    <child link="left_middle_fingertip" />
-    <axis xyz="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
   <link name="left_ring_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 -1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00081999999999999998 -0.00036999999999999999 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="-1.6999999999999999e-09" ixz="1e-11" iyy="0.000000107" iyz="-9.9999999999999994e-12" izz="0.00000017217" />
     </inertial>
-    <visual name="left_ring_MCP_VL_visual_1">
-      <origin xyz="-1.677664178689753e-07 -2.080262005155209e-07 1.050231305810279e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_MCP_VL.STL" />
       </geometry>
-      <material name="left_ring_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_ring_MCP_VL_collision_1">
-      <origin xyz="-1.677664178689753e-07 -2.080262005155209e-07 1.050231305810279e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_ring_MCP_FE" type="revolute">
-    <origin xyz="0.0015 0.0103 0.0929" rpy="0 -1.5707963267948966 -1.5707963267948966" />
+    <origin xyz="0 0.010999999999999999 0.081000000000000003" rpy="-1.3204 -1.2114 2.9066000000000001" />
     <parent link="left_hand_C_MC" />
     <child link="left_ring_MCP_VL" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_ring_PP">
     <inertial>
-      <origin xyz="0.027 -5.5E-4 -6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="-3.29E-7" ixz="-1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 0.00036000000000000002 0.0082000000000000007" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="-1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="-6.0749999999999998e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="left_ring_PP_visual_1">
-      <origin xyz="-1.677664178689753e-07 1.050238947197801e-07 2.080258146852643e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_PP_phalanx.STL" />
       </geometry>
-      <material name="left_ring_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_ring_PP_collision_1">
-      <origin xyz="-1.677664178689753e-07 1.050238947197801e-07 2.080258146852643e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -2707,185 +2831,145 @@
     <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
     <parent link="left_ring_MCP_VL" />
     <child link="left_ring_PP" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_ring_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 0.00072000000000000005 0.00046999999999999999" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="9.1590000000000002e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="left_ring_MP_visual_1">
-      <origin xyz="-1.677667519350834e-07 -2.233863821698989e-07 2.816191919663424e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_MP_phalanx.STL" />
       </geometry>
-      <material name="left_ring_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_ring_MP_collision_1">
-      <origin xyz="-1.677667519350834e-07 -2.233863821698989e-07 2.816191919663424e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_ring_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="-1.5707963267948966 0 0" />
+    <origin xyz="0.042285999999999997 0 0.015391" rpy="-1.5707963267948966 -0.34906999999999999 0" />
     <parent link="left_ring_PP" />
     <child link="left_ring_MP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="left_ring_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.0055547255966578403 0.00250061877136469 -0.000267061599305236" rpy="0 0 0" />
+      <mass value="0.00521052624028864" />
+      <inertia ixx="1.04197256352637e-07" iyy="2.54502842245935e-07" izz="2.40189970758874e-07" ixy="-4.3757070296650799e-08" ixz="-5.85496899557965e-09" iyz="-1.8886581953072702e-09" />
     </inertial>
-    <visual name="left_ring_DP_visual_1">
-      <origin xyz="-1.677669757560452e-07 -2.336809720449029e-07 3.999761267331481e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_DP_rigid.STL" />
       </geometry>
-      <material name="left_ring_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_ring_DP_collision_1">
-      <origin xyz="-1.677669757560452e-07 -2.336809720449029e-07 3.999761267331481e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_ring_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="-0.024163 0 0" />
     <parent link="left_ring_MP" />
     <child link="left_ring_DP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
-  </joint>
-  <link name="left_ring_elastomer">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
-    </inertial>
-    <visual name="left_ring_elastomer_visual_1">
-      <origin xyz="3.999767429901935e-07 1.677663651333816e-07 2.336803558156131e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-      <material name="left_ring_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
-      </material>
-    </visual>
-    <collision name="left_ring_elastomer_collision_1">
-      <origin xyz="3.999767429901935e-07 1.677663651333816e-07 2.336803558156131e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_ring_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
-    <parent link="left_ring_DP" />
-    <child link="left_ring_elastomer" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="left_ring_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
-  <joint name="left_ring_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0260092574262507 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="left_ring_elastomer" />
-    <child link="left_ring_fingertip" />
-    <axis xyz="0 0 0" />
-  </joint>
-  <link name="left_pinky_MC">
-    <inertial>
-      <origin xyz="0.011502 0.005621 0.030192" rpy="0 0 0" />
-      <mass value="0.123347" />
-      <inertia ixx="3.7226182E-05" ixy="-3.3554E-08" ixz="-7.90639E-07" iyy="4.4739532E-05" iyz="-1.01988E-06" izz="1.7056534E-05" />
-    </inertial>
-    <visual name="left_pinky_MC_visual_1">
-      <origin xyz="1.254501971470479e-07 9.978726048243125e-08 3.784239338555651e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_pinky_MC_visual.STL" scale="1 1 1" />
-      </geometry>
-      <material name="left_pinky_MC_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
-      </material>
-    </visual>
-    <collision name="left_pinky_MC_collision_1">
-      <origin xyz="1.254501971470479e-07 9.978726048243125e-08 3.784239338555651e-07" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_pinky_MC_visual.STL" scale="1 1 1" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_pinky_CMC" type="revolute">
-    <origin xyz="0.01136 0.0263 0.0869" rpy="-3.141592653589793 0 3.141592653589793" />
-    <parent link="left_hand_C_MC" />
-    <child link="left_pinky_MC" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="0.2618" effort="0.5285" velocity="35.07416159" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
   </joint>
   <link name="left_pinky_MCP_VL">
     <inertial>
-      <origin xyz="-9.2E-03 -1.3E-03 0" rpy="0 0 0" />
-      <mass value="2.21E-03" />
-      <inertia ixx="1.77E-07" ixy="5.4E-09" ixz="0" iyy="1.104E-07" iyz="0" izz="2.23E-07" />
+      <origin xyz="-0.00081999999999999998 -0.00036999999999999999 0" rpy="0 0 0" />
+      <mass value="0.00315" />
+      <inertia ixx="0.00000012848" ixy="-1.6999999999999999e-09" ixz="1e-11" iyy="0.000000107" iyz="-9.9999999999999994e-12" izz="0.00000017217" />
     </inertial>
-    <visual name="left_pinky_MCP_VL_visual_1">
-      <origin xyz="-4.039524673649098e-07 -1.066531438165264e-07 1.325231171744878e-07" rpy="0 0 0" />
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_MCP_VL.STL" />
       </geometry>
-      <material name="left_pinky_MCP_VL_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_pinky_MCP_VL_collision_1">
-      <origin xyz="-4.039524673649098e-07 -1.066531438165264e-07 1.325231171744878e-07" rpy="0 0 0" />
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MCP_VL_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_MCP_VL.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_pinky_MCP_FE" type="revolute">
-    <origin xyz="0.00836 0.0048 0" rpy="-1.5707963267948966 1.5707963267948966 0" />
-    <parent link="left_pinky_MC" />
+    <origin xyz="0.002 0.031 0.072999999999999995" rpy="-1.0948 -1.1820999999999999 2.6964000000000001" />
+    <parent link="left_hand_C_MC" />
     <child link="left_pinky_MCP_VL" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.17453293" upper="1.5708" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.57079633" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_pinky_PP">
     <inertial>
-      <origin xyz="0.027 -5.5E-4 -6.8E-4" rpy="0 0 0" />
-      <mass value="0.04741" />
-      <inertia ixx="2.168E-06" ixy="-3.29E-7" ixz="-1.34E-7" iyy="1.1394E-5" iyz="-1.608E-8" izz="1.1045E-5" />
+      <origin xyz="0.02554 0.00036000000000000002 0.0082000000000000007" rpy="0 0 0" />
+      <mass value="0.03778" />
+      <inertia ixx="0.00000219015" ixy="-1.5313e-07" ixz="-1.99663e-06" iyy="0.00000791034" iyz="-6.0749999999999998e-08" izz="0.00000703244" />
     </inertial>
-    <visual name="left_pinky_PP_visual_1">
-      <origin xyz="-4.039524673649098e-07 1.325235089444377e-07 1.066526570392412e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_PP_phalanx.STL" />
       </geometry>
-      <material name="left_pinky_PP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_pinky_PP_collision_1">
-      <origin xyz="-4.039524673649098e-07 1.325235089444377e-07 1.066526570392412e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_PP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_PP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_PP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_PP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
@@ -2893,107 +2977,246 @@
     <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
     <parent link="left_pinky_MCP_VL" />
     <child link="left_pinky_PP" />
-    <axis xyz="0 0 1" />
-    <limit lower="-0.3491" upper="0.3491" effort="1.864" velocity="16.07692878" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.34906585" upper="0.34906585" effort="1.864" velocity="16.07692878" />
   </joint>
   <link name="left_pinky_MP">
     <inertial>
-      <origin xyz="0.01212 -0.00116 5.8E-4" rpy="0 0 0" />
-      <mass value="0.01824" />
-      <inertia ixx="5.77E-7" ixy="-1.835E-8" ixz="1.0615E-7" iyy="1.923E-6" iyz="-4.01E-9" izz="1.9986E-6" />
+      <origin xyz="0.01558 0.00072000000000000005 0.00046999999999999999" rpy="0 0 0" />
+      <mass value="0.02207" />
+      <inertia ixx="0.00000061878" ixy="9.1590000000000002e-08" ixz="-1.0729e-07" iyy="0.00000221955" iyz="8.5e-09" izz="0.00000219347" />
     </inertial>
-    <visual name="left_pinky_MP_visual_1">
-      <origin xyz="-4.039528065380438e-07 -1.334183604984052e-07 3.091180814790428e-07" rpy="0 0 0" />
+    <visual name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_MP_phalanx.STL" />
       </geometry>
-      <material name="left_pinky_MP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_pinky_MP_collision_1">
-      <origin xyz="-4.039528065380438e-07 -1.334183604984052e-07 3.091180814790428e-07" rpy="0 0 0" />
+    <visual name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__left_MP_visual.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_MP_cylinder.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="phalanx">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_MP_phalanx.STL" />
+      </geometry>
+    </collision>
+    <collision name="cylinder">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_MP_cylinder.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_pinky_PIP" type="revolute">
-    <origin xyz="0.047 0 0" rpy="-1.5707963267948966 0 0" />
+    <origin xyz="0.042285999999999997 0 0.015391" rpy="-1.5707963267948966 -0.34906999999999999 0" />
     <parent link="left_pinky_PP" />
     <child link="left_pinky_MP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.7453" effort="0.638" velocity="11.61831603" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.1745329" upper="2.0943951" effort="0.638" velocity="11.61831603" />
   </joint>
   <link name="left_pinky_DP">
     <inertial>
-      <origin xyz="0.01276 -0.00263 -1.1E-4" rpy="0 0 0" />
-      <mass value="0.00455" />
-      <inertia ixx="1.343E-7" ixy="-1.48E-9" ixz="5.97E-9" iyy="2.9365E-7" iyz="-8.7E-10" izz="2.981E-7" />
+      <origin xyz="0.0055547255971153398 0.0025007409977941598 -0.000277395303509586" rpy="0 0 0" />
+      <mass value="0.00521052622872438" />
+      <inertia ixx="1.04164754824155e-07" iyy="2.54471609697314e-07" izz="2.40188703355269e-07" ixy="-4.3759817093452199e-08" ixz="-5.62203186206272e-09" iyz="-1.9482145104595401e-09" />
     </inertial>
-    <visual name="left_pinky_DP_visual_1">
-      <origin xyz="-4.039530339117192e-07 -1.513567503830249e-07 4.274742809590171e-07" rpy="0 0 0" />
+    <visual name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_DP_rigid.STL" />
       </geometry>
-      <material name="left_pinky_DP_visual_material_1">
-        <color rgba="0.792 0.82 0.933 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_pinky_DP_collision_1">
-      <origin xyz="-4.039530339117192e-07 -1.513567503830249e-07 4.274742809590171e-07" rpy="0 0 0" />
+    <collision name="rigid">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__DP_visual_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_DP_rigid.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_pinky_DIP" type="revolute">
-    <origin xyz="0.0315 0 0" rpy="0 0 0" />
+    <origin xyz="0.027 0 0" rpy="0 0 0" />
     <parent link="left_pinky_MP" />
     <child link="left_pinky_DP" />
-    <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.3963" effort="0.189369" velocity="14.66594768" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.5235988" upper="1.5707963" effort="0.189369" velocity="14.66594768" />
+  </joint>
+  <link name="left_thumb_elastomer">
+    <inertial>
+      <origin xyz="-1.90165709176889e-07 0.016022046447592399 -0.0017456800904531501" rpy="0 0 0" />
+      <mass value="0.0022557383817715" />
+      <inertia ixx="8.41668930392667e-08" iyy="6.09538998136429e-08" izz="9.89644390599757e-08" ixy="-3.6397735170670899e-12" ixz="3.07773367491461e-12" iyz="-1.8476236452808e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_thumb_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_thumb_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="left_thumb_DP" />
+    <child link="left_thumb_elastomer" />
+  </joint>
+  <link name="left_index_elastomer">
+    <inertial>
+      <origin xyz="2.8927109278645102e-07 0.015096113041296599 -0.0013348421666880099" rpy="0 0 0" />
+      <mass value="0.00166947377127562" />
+      <inertia ixx="5.43744787226915e-08" iyy="3.55162917305308e-08" izz="6.04654607147525e-08" ixy="2.7006949522209302e-12" ixz="1.31519088174085e-12" iyz="-1.1622644016251e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_index_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_index_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="left_index_DP" />
+    <child link="left_index_elastomer" />
+  </joint>
+  <link name="left_middle_elastomer">
+    <inertial>
+      <origin xyz="2.8927109278645102e-07 0.015096113041296599 -0.0013348421666880099" rpy="0 0 0" />
+      <mass value="0.00166947377127562" />
+      <inertia ixx="5.43744787226915e-08" iyy="3.55162917305308e-08" izz="6.04654607147524e-08" ixy="2.7006949522209302e-12" ixz="1.31519088174085e-12" iyz="-1.1622644016251e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_middle_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_middle_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="left_middle_DP" />
+    <child link="left_middle_elastomer" />
+  </joint>
+  <link name="left_ring_elastomer">
+    <inertial>
+      <origin xyz="-3.1962828343413498e-05 0.0150961129889469 -0.00133446071734945" rpy="0 0 0" />
+      <mass value="0.00166947375971136" />
+      <inertia ixx="5.43780973533014e-08" iyy="3.55162894802179e-08" izz="6.04618433883403e-08" ixy="-2.7810922469194201e-10" ixz="1.48433849616458e-10" iyz="-1.16193141284714e-08" />
+    </inertial>
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_elastomer.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_ring_elastomer.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_ring_elastomer_fix_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 -1.5707963267948966 0" />
+    <parent link="left_ring_DP" />
+    <child link="left_ring_elastomer" />
   </joint>
   <link name="left_pinky_elastomer">
     <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-4" />
-      <inertia ixx="1E-10" ixy="0" ixz="0" iyy="1E-10" iyz="0" izz="1E-10" />
+      <origin xyz="2.89271092786502e-07 0.015096113041296599 -0.0013348421666880099" rpy="0 0 0" />
+      <mass value="0.00166947377127562" />
+      <inertia ixx="5.43744787226915e-08" iyy="3.55162917305308e-08" izz="6.04654607147525e-08" ixy="2.70069495222008e-12" ixz="1.31519088174076e-12" iyz="-1.1622644016251e-08" />
     </inertial>
-    <visual name="left_pinky_elastomer_visual_1">
-      <origin xyz="4.274742809590171e-07 4.039530338006969e-07 1.513567504107804e-07" rpy="0 0 0" />
+    <visual name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_elastomer.STL" />
       </geometry>
-      <material name="left_pinky_elastomer_visual_material_1">
-        <color rgba="0.2 1 0.2 1" />
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
       </material>
     </visual>
-    <collision name="left_pinky_elastomer_collision_1">
-      <origin xyz="4.274742809590171e-07 4.039530338006969e-07 1.513567504107804e-07" rpy="0 0 0" />
+    <collision name="elastomer">
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="../../../mesh/visual/wave/w01/meshes_left_sharpa_wave__elastomer_HB1_4F.STL" scale="1 1 1" />
+        <mesh filename="../../../mesh/visual/wave/w02/W02_L_meshes/left_pinky_elastomer.STL" />
       </geometry>
     </collision>
   </link>
   <joint name="left_pinky_elastomer_fix_joint" type="fixed">
-    <origin xyz="0 0 0" rpy="1.5707963267948966 -1.5707963267948966 0" />
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 -1.5707963267948966 0" />
     <parent link="left_pinky_DP" />
     <child link="left_pinky_elastomer" />
-    <axis xyz="0 0 0" />
   </joint>
-  <link name="left_pinky_fingertip">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <mass value="1E-06" />
-      <inertia ixx="2E-12" ixy="0" ixz="0" iyy="2E-12" iyz="0" izz="2E-12" />
-    </inertial>
-  </link>
+  <link name="left_thumb_fingertip" />
+  <joint name="left_thumb_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.026740442932416699 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+    <parent link="left_thumb_DP" />
+    <child link="left_thumb_fingertip" />
+  </joint>
+  <link name="left_index_fingertip" />
+  <joint name="left_index_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.024966493257084901 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+    <parent link="left_index_DP" />
+    <child link="left_index_fingertip" />
+  </joint>
+  <link name="left_middle_fingertip" />
+  <joint name="left_middle_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.024966493257084901 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+    <parent link="left_middle_DP" />
+    <child link="left_middle_fingertip" />
+  </joint>
+  <link name="left_ring_fingertip" />
+  <joint name="left_ring_fingertip_fix_joint" type="fixed">
+    <origin xyz="0.0249664932600074 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+    <parent link="left_ring_DP" />
+    <child link="left_ring_fingertip" />
+  </joint>
+  <link name="left_pinky_fingertip" />
   <joint name="left_pinky_fingertip_fix_joint" type="fixed">
-    <origin xyz="0 -0.0260092574262507 0" rpy="1.5707963267948966 1.5707963267948966 0" />
-    <parent link="left_pinky_elastomer" />
+    <origin xyz="0.024966493257084901 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+    <parent link="left_pinky_DP" />
     <child link="left_pinky_fingertip" />
-    <axis xyz="0 0 0" />
   </joint>
   <link name="neck_base_link">
     <inertial>
@@ -3017,6 +3240,12 @@
       </geometry>
     </collision>
   </link>
+    <joint name="neck_base_joint" type="fixed">
+    <origin xyz="-0.024 0 0.2365" rpy="0 0 0" />
+    <parent link="torso_base_link" />
+    <child link="neck_base_link" />
+    <axis xyz="0 0 0" />
+  </joint>
   <link name="neck_base_link_fabric">
     <visual name="neck_base_link_fabric_visual_1">
       <origin xyz="0 0 0" rpy="0 0 0" />
@@ -3032,12 +3261,6 @@
     <origin xyz="0 0 0" rpy="0 0 0" />
     <parent link="neck_base_link" />
     <child link="neck_base_link_fabric" />
-  </joint>
-  <joint name="neck_base_joint" type="fixed">
-    <origin xyz="-0.024 0 0.2365" rpy="0 0 0" />
-    <parent link="torso_base_link" />
-    <child link="neck_base_link" />
-    <axis xyz="0 0 0" />
   </joint>
   <link name="neck_link_1">
     <inertial>

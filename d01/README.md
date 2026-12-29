@@ -9,10 +9,10 @@ For HA1.2 D01-W, you can open either [USD model in Isaac Sim](#usd-models-for-is
 | --- | --- | --- | --- | --- | --- |
 | HA1.1 | D01-S | W01 | [ha1.1/d01-s/](ha1.1/d01-s/) | [D01-S-HA1.1-W01.urdf](ha1.1/d01-s/urdf/D01-S-HA1.1-W01.urdf) | — |
 | HA1.2 | D01-W | W01 | [ha1.2/d01-w/](ha1.2/d01-w/) | [D01-W-HA1.2-W01.urdf](ha1.2/d01-w/urdf/D01-W-HA1.2-W01.urdf) | [NTH-HA1.xml](ha1.2/d01-w/mjcf/NTH-HA1.xml) |
-| HA2.0 | D01-S | W01 | [ha2.0/d01-s-w01/](ha2.0/d01-s-w01/) | [D01S-W01-T5-WF-FTX-01.urdf](ha2.0/d01-s-w01/urdf/D01S-W01-T5-WF-FTX-01.urdf) | [D01S-W01-T5-WF-FTX-01.xml](ha2.0/d01-s-w01/mjcf/D01S-W01-T5-WF-FTX-01.xml) |
-| HA2.0 | D01-S | W02 | [ha2.0/d01-s-w02/](ha2.0/d01-s-w02/) | [D01S-W02-T5-WF-FTX-01.urdf](ha2.0/d01-s-w02/urdf/D01S-W02-T5-WF-FTX-01.urdf) | [D01S-W02-T5-WF-FTX-01.xml](ha2.0/d01-s-w02/mjcf/D01S-W02-T5-WF-FTX-01.xml) |
-| HA2.0 | D01-W | W01 | [ha2.0/d01-w-w01/](ha2.0/d01-w-w01/) | [D01W-W01-T5-WF-FTX-01.urdf](ha2.0/d01-w-w01/urdf/D01W-W01-T5-WF-FTX-01.urdf) | [D01W-W01-T5-WF-FTX-01.xml](ha2.0/d01-w-w01/mjcf/D01W-W01-T5-WF-FTX-01.xml) |
-| HA2.0 | D01-W | W02 | [ha2.0/d01-w-w02/](ha2.0/d01-w-w02/) | [D01W-W02-T5-WF-FTX-01.urdf](ha2.0/d01-w-w02/urdf/D01W-W02-T5-WF-FTX-01.urdf) | [D01W-W02-T5-WF-FTX-01.xml](ha2.0/d01-w-w02/mjcf/D01W-W02-T5-WF-FTX-01.xml) |
+| HA2.0 | D01-S | W01 | [ha2.0/d01-s-w01/](ha2.0/d01-s-w01/) | [D01-W01-NA-01.urdf](ha2.0/d01-s-w01/urdf/D01-W01-NA-01.urdf) | [D01-W01-NA-01.xml](ha2.0/d01-s-w01/mjcf/D01-W01-NA-01.xml) |
+| HA2.0 | D01-S | W02 | [ha2.0/d01-s-w02/](ha2.0/d01-s-w02/) | [D01-W02-NA-01.urdf](ha2.0/d01-s-w02/urdf/D01-W02-NA-01.urdf) | [D01-W02-NA-01.xml](ha2.0/d01-s-w02/mjcf/D01-W02-NA-01.xml) |
+| HA2.0 | D01-W | W01 | [ha2.0/d01-w-w01/](ha2.0/d01-w-w01/) | [D01W-W01-NA-01.urdf](ha2.0/d01-w-w01/urdf/D01W-W01-NA-01.urdf) | [D01W-W01-NA-01.xml](ha2.0/d01-w-w01/mjcf/D01W-W01-NA-01.xml) |
+| HA2.0 | D01-W | W02 | [ha2.0/d01-w-w02/](ha2.0/d01-w-w02/) | [D01W-W02-NA-01.urdf](ha2.0/d01-w-w02/urdf/D01W-W02-NA-01.urdf) | [D01W-W02-NA-01.xml](ha2.0/d01-w-w02/mjcf/D01W-W02-NA-01.xml) |
 
 ## Chassis and joints
 
@@ -41,8 +41,8 @@ directories group meshes by chassis, shared body components and hand model.
 Standard URDF and MJCF models reuse visual meshes for contact. To select the
 precise version, look for `-precise-collision` before the file extension.
 For example, HA2.0 D01-S with W01 has both a
-[standard URDF](ha2.0/d01-s-w01/urdf/D01S-W01-T5-WF-FTX-01.urdf) and a
-[precise collision URDF](ha2.0/d01-s-w01/urdf/D01S-W01-T5-WF-FTX-01-precise-collision.urdf).
+[standard URDF](ha2.0/d01-s-w01/urdf/D01-W01-NA-01.urdf) and a
+[precise collision URDF](ha2.0/d01-s-w01/urdf/D01-W01-NA-01-precise-collision.urdf).
 
 Precise models use dedicated collision meshes and, on D01-W, cylinders for
 the wheels. The D01-S feet or fixed base and the W02 hands and adapters
